@@ -11,9 +11,9 @@
   ],
   "only_germany": false,
   "market_language": "",
-  "available": 11,
-  "available_graded": 0,
-  "sold": 1,
+  "available": 9,
+  "available_graded": 3,
+  "sold": 0,
   "inserted": 0,
   "listings": [
     {
@@ -28,7 +28,7 @@
       "quantity": 1,
       "condition": "PL",
       "comment": "",
-      "date": 1791414736.9902382,
+      "date": 1795915220.785755,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -64,6 +64,14 @@
         [
           0,
           1788993606.6465447
+        ],
+        [
+          1,
+          1794282690.36804
+        ],
+        [
+          0,
+          1794282690.36804
         ]
       ],
       "first_date": 1774137769.9998093,
@@ -520,11 +528,11 @@
         "country": "Item location: United Kingdom"
       },
       "language": "Japanese",
-      "price": 66.79,
+      "price": 67.86,
       "quantity": 1,
       "condition": "PO",
       "comment": "",
-      "date": 1791414736.9902382,
+      "date": 1795915220.785755,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -571,6 +579,82 @@
         [
           66.78,
           1791302686.441258
+        ],
+        [
+          66.79,
+          1791414736.9902382
+        ],
+        [
+          66.84,
+          1791592259.9403925
+        ],
+        [
+          66.92,
+          1791766884.5651703
+        ],
+        [
+          67.07,
+          1792138374.6821043
+        ],
+        [
+          67.19,
+          1792312510.0686088
+        ],
+        [
+          67.25,
+          1792502087.601705
+        ],
+        [
+          67.56,
+          1792674025.4494386
+        ],
+        [
+          67.65,
+          1793090542.153649
+        ],
+        [
+          67.72,
+          1793283712.3461852
+        ],
+        [
+          67.91,
+          1793615102.0441554
+        ],
+        [
+          67.81,
+          1793784455.844049
+        ],
+        [
+          67.9,
+          1793920204.241088
+        ],
+        [
+          67.91,
+          1794051105.1910975
+        ],
+        [
+          67.86,
+          1794282690.36804
+        ],
+        [
+          67.91,
+          1794830726.374059
+        ],
+        [
+          67.63,
+          1795197089.808004
+        ],
+        [
+          67.59,
+          1795378229.8592408
+        ],
+        [
+          67.71,
+          1795544506.599894
+        ],
+        [
+          67.7,
+          1795800262.6007373
         ]
       ],
       "previous_quantities": [],
@@ -624,8 +708,8 @@
       "price": 73.75,
       "quantity": 0,
       "condition": "GD",
-      "comment": "RELISTED! Really near to excellent",
-      "date": 1790546783.9954505,
+      "comment": "Really near to excellent",
+      "date": 1795378229.8592408,
       "ended": true,
       "new": false,
       "previous_prices": [],
@@ -677,6 +761,14 @@
         [
           1,
           1790546783.9954505
+        ],
+        [
+          0,
+          1790546783.9954505
+        ],
+        [
+          1,
+          1795378229.8592408
         ]
       ],
       "first_date": 1771628713.2180197,
@@ -702,7 +794,7 @@
       "quantity": 1,
       "condition": "EX",
       "comment": "A13",
-      "date": 1791414736.9902382,
+      "date": 1795915220.785755,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -741,14 +833,19 @@
       },
       "language": "Japanese",
       "price": 120.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "EX",
       "comment": "Great Card. Ask for fotos",
-      "date": 1791414736.9902382,
-      "ended": false,
+      "date": 1791592259.9403925,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1791592259.9403925
+        ]
+      ],
       "first_date": 1790546783.9954505,
       "last_date": 0.0,
       "price_is_new": false,
@@ -772,7 +869,7 @@
       "quantity": 1,
       "condition": "EX",
       "comment": "TCG Shop in Finland - Ask for more cards",
-      "date": 1791414736.9902382,
+      "date": 1795915220.785755,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -797,14 +894,19 @@
       },
       "language": "Japanese",
       "price": 139.9,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "EX",
       "comment": "EXC+ | B7",
-      "date": 1791414736.9902382,
-      "ended": false,
+      "date": 1793090542.153649,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1793090542.153649
+        ]
+      ],
       "first_date": 1780888952.394076,
       "last_date": 0.0,
       "price_is_new": false,
@@ -858,14 +960,19 @@
       },
       "language": "Japanese",
       "price": 194.95,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "",
       "date": 1791414736.9902382,
-      "ended": false,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1791414736.9902382
+        ]
+      ],
       "first_date": 1790372464.6377602,
       "last_date": 0.0,
       "price_is_new": false,
@@ -919,11 +1026,11 @@
       },
       "language": "Japanese",
       "price": 199.95,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "Clean copy. truly Near Mint",
-      "date": 1791414736.9902382,
-      "ended": false,
+      "date": 1794282690.36804,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -943,6 +1050,10 @@
         [
           0,
           1782404028.2707436
+        ],
+        [
+          1,
+          1794282690.36804
         ]
       ],
       "first_date": 1781535026.7671463,
@@ -960,29 +1071,20 @@
       "card": "Latios EX  (XY6 082)",
       "canonical_name": "Pokemon_Products_Singles_Emerald-Break_Latios-EX-V2",
       "seller": {
-        "name": "entonsmigraene",
+        "name": "Cardsharks",
         "country": "Item location: Germany"
       },
       "language": "Japanese",
       "price": 199.99,
       "quantity": 1,
       "condition": "NM",
-      "comment": "",
-      "date": 1791414736.9902382,
+      "comment": "POK JP_1",
+      "date": 1795915220.785755,
       "ended": false,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [
-        [
-          1,
-          1787260452.426541
-        ],
-        [
-          0,
-          1787260452.426541
-        ]
-      ],
-      "first_date": 1786228781.9521933,
+      "previous_quantities": [],
+      "first_date": 1795800262.6007373,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
@@ -1002,19 +1104,73 @@
       },
       "language": "Japanese",
       "price": 199.99,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "Booster > Sleeve > Toploader - DM me for more pics",
-      "date": 1791414736.9902382,
-      "ended": false,
+      "date": 1794282690.36804,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1792810893.6078284
+        ],
+        [
+          0,
+          1792810893.6078284
+        ],
+        [
+          1,
+          1794282690.36804
+        ]
+      ],
       "first_date": 1780235296.7097168,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
       "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Latios EX  (XY6 082)",
+      "canonical_name": "Pokemon_Products_Singles_Emerald-Break_Latios-EX-V2",
+      "seller": {
+        "name": "entonsmigraene",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 199.99,
+      "quantity": 0,
+      "condition": "NM",
+      "comment": "",
+      "date": 1791963296.061364,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1787260452.426541
+        ],
+        [
+          0,
+          1787260452.426541
+        ],
+        [
+          1,
+          1791963296.061364
+        ]
+      ],
+      "first_date": 1786228781.9521933,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
       "grade_company": "",
@@ -1141,19 +1297,57 @@
       },
       "language": "Korean",
       "price": 230.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "",
-      "date": 1791414736.9902382,
-      "ended": false,
+      "date": 1793090542.153649,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1793090542.153649
+        ]
+      ],
       "first_date": 1789732693.9823854,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
       "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Latios EX  (XY6 082)",
+      "canonical_name": "Pokemon_Products_Singles_Emerald-Break_Latios-EX-V2",
+      "seller": {
+        "name": "JNCollect",
+        "country": "Item location: Netherlands"
+      },
+      "language": "Japanese",
+      "price": 250.0,
+      "quantity": 0,
+      "condition": "NM",
+      "comment": "Sent in sleeve & toploader",
+      "date": 1795378229.8592408,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1795378229.8592408
+        ]
+      ],
+      "first_date": 1793920204.241088,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
       "grade_company": "",
@@ -1284,6 +1478,71 @@
       "card": "Latios EX  (XY6 082)",
       "canonical_name": "Pokemon_Products_Singles_Emerald-Break_Latios-EX-V2",
       "seller": {
+        "name": "azertyna56",
+        "country": "Item location: France"
+      },
+      "language": "Japanese",
+      "price": 680.0,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "PSA 9 NEW CERT",
+      "date": 1795915220.785755,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          900.0,
+          1794051105.1910975
+        ],
+        [
+          800.0,
+          1794830726.374059
+        ]
+      ],
+      "previous_quantities": [],
+      "first_date": 1793615102.0441554,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 9.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Latios EX  (XY6 082)",
+      "canonical_name": "Pokemon_Products_Singles_Emerald-Break_Latios-EX-V2",
+      "seller": {
+        "name": "Pokeluca97",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 749.99,
+      "quantity": 1,
+      "condition": "NM",
+      "comment": "Fotos auf Anfrage",
+      "date": 1795915220.785755,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1793784455.844049,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Latios EX  (XY6 082)",
+      "canonical_name": "Pokemon_Products_Singles_Emerald-Break_Latios-EX-V2",
+      "seller": {
         "name": "Jungle-World-TCG",
         "country": "Item location: Germany"
       },
@@ -1292,20 +1551,28 @@
       "quantity": 0,
       "condition": "MT",
       "comment": "PSA 10  / Lokal Store in Esslingen",
-      "date": 1791302686.441258,
+      "date": 1791766884.5651703,
       "ended": true,
-      "new": true,
+      "new": false,
       "previous_prices": [],
       "previous_quantities": [
         [
           1,
           1791302686.441258
+        ],
+        [
+          0,
+          1791302686.441258
+        ],
+        [
+          1,
+          1791766884.5651703
         ]
       ],
       "first_date": 1790372464.6377602,
       "last_date": 0.0,
       "price_is_new": false,
-      "quantity_change": -1,
+      "quantity_change": 0,
       "first_ed": 0,
       "reverse_holo": 0,
       "archived": false,
@@ -1336,6 +1603,43 @@
         ]
       ],
       "first_date": 1773226038.229203,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Latios EX  (XY6 082)",
+      "canonical_name": "Pokemon_Products_Singles_Emerald-Break_Latios-EX-V2",
+      "seller": {
+        "name": "HoloKage",
+        "country": "Item location: Spain"
+      },
+      "language": "Japanese",
+      "price": 950.0,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "PSA 10",
+      "date": 1795915220.785755,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          1600.0,
+          1794830726.374059
+        ],
+        [
+          1200.0,
+          1795544506.599894
+        ]
+      ],
+      "previous_quantities": [],
+      "first_date": 1794830726.374059,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
@@ -1393,6 +1697,34 @@
         ]
       ],
       "first_date": 1784066057.9999855,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Latios EX  (XY6 082)",
+      "canonical_name": "Pokemon_Products_Singles_Emerald-Break_Latios-EX-V2",
+      "seller": {
+        "name": "Lojer",
+        "country": "Item location: Austria"
+      },
+      "language": "Japanese",
+      "price": 12567.0,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "PSA 10 New Cert [POP 14]",
+      "date": 1795915220.785755,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1792138374.6821043,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,

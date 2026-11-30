@@ -11,8 +11,8 @@
   ],
   "only_germany": "False",
   "market_language": "",
-  "available": 17,
-  "available_graded": 7,
+  "available": 18,
+  "available_graded": 5,
   "sold": 0,
   "inserted": 0,
   "listings": [
@@ -422,11 +422,11 @@
       },
       "language": "Korean",
       "price": 250.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "",
-      "date": 1791409122.4590344,
-      "ended": false,
+      "date": 1794044010.6919515,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -450,6 +450,10 @@
         [
           0,
           1790866037.8099365
+        ],
+        [
+          1,
+          1794044010.6919515
         ]
       ],
       "first_date": 1784298199.2927775,
@@ -505,11 +509,11 @@
       },
       "language": "Korean",
       "price": 299.98,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "Store in Budapest. Buy and Sell Cards",
-      "date": 1791409122.4590344,
-      "ended": false,
+      "date": 1794822699.623874,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -543,6 +547,14 @@
         [
           312.8,
           1790866037.8099365
+        ],
+        [
+          299.98,
+          1791409122.4590344
+        ],
+        [
+          249.99,
+          1792073838.6043625
         ]
       ],
       "previous_quantities": [
@@ -553,6 +565,26 @@
         [
           0,
           1778109301.1397724
+        ],
+        [
+          1,
+          1791409122.4590344
+        ],
+        [
+          0,
+          1791409122.4590344
+        ],
+        [
+          1,
+          1792667223.185422
+        ],
+        [
+          0,
+          1792667223.185422
+        ],
+        [
+          1,
+          1794822699.623874
         ]
       ],
       "first_date": 1775887404.5221043,
@@ -578,11 +610,20 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1791409122.4590344,
+      "date": 1795909598.7553253,
       "ended": false,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1794822699.623874
+        ],
+        [
+          0,
+          1794822699.623874
+        ]
+      ],
       "first_date": 1789727419.172343,
       "last_date": 0.0,
       "price_is_new": false,
@@ -756,7 +797,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "From booster to sleeve and top loader (Negotiable price)",
-      "date": 1791409122.4590344,
+      "date": 1795909598.7553253,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -1023,6 +1064,39 @@
       "card": "MRayquaza EX  (XY7 095)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
       "seller": {
+        "name": "RichardMateo22",
+        "country": "Item location: Spain"
+      },
+      "language": "Japanese",
+      "price": 450.0,
+      "quantity": 0,
+      "condition": "LP",
+      "comment": "Binder card! Photos Avaliable!",
+      "date": 1794822699.623874,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1794822699.623874
+        ]
+      ],
+      "first_date": 1794822699.623874,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
         "name": "BDMSTR",
         "country": "Item location: Belgium"
       },
@@ -1186,11 +1260,11 @@
       },
       "language": "Korean",
       "price": 499.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "EX",
       "comment": "",
-      "date": 1791409122.4590344,
-      "ended": false,
+      "date": 1793083074.7951446,
+      "ended": true,
       "new": false,
       "previous_prices": [],
       "previous_quantities": [
@@ -1201,9 +1275,96 @@
         [
           0,
           1782307045.5794203
+        ],
+        [
+          1,
+          1793083074.7951446
         ]
       ],
       "first_date": 1778013474.9135118,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
+        "name": "SB-Cards",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 500.0,
+      "quantity": 1,
+      "condition": "PL",
+      "comment": "SB",
+      "date": 1795909598.7553253,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          660.0,
+          1793083074.7951446
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1793083074.7951446
+        ],
+        [
+          0,
+          1793083074.7951446
+        ]
+      ],
+      "first_date": 1792667223.185422,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
+        "name": "CyCardSeller",
+        "country": "Item location: Cyprus"
+      },
+      "language": "Japanese",
+      "price": 500.0,
+      "quantity": 0,
+      "condition": "GD",
+      "comment": "Takes 2 weeks to ship & free shipping",
+      "date": 1793276642.240753,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1792667223.185422
+        ],
+        [
+          0,
+          1792667223.185422
+        ],
+        [
+          1,
+          1793276642.240753
+        ]
+      ],
+      "first_date": 1792494619.058109,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
@@ -1251,6 +1412,43 @@
       "card": "MRayquaza EX  (XY7 095)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
       "seller": {
+        "name": "RichardMateo22",
+        "country": "Item location: Spain"
+      },
+      "language": "Japanese",
+      "price": 545.0,
+      "quantity": 1,
+      "condition": "PL",
+      "comment": "Binder card! Price negotiable ;)",
+      "date": 1795909598.7553253,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          400.0,
+          1795190214.194298
+        ],
+        [
+          500.0,
+          1795537395.3919554
+        ]
+      ],
+      "previous_quantities": [],
+      "first_date": 1795190214.194298,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
         "name": "TolarianAcademy",
         "country": "Item location: Italy"
       },
@@ -1259,7 +1457,7 @@
       "quantity": 1,
       "condition": "EX",
       "comment": "",
-      "date": 1791409122.4590344,
+      "date": 1795909598.7553253,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -1702,7 +1900,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "Shipping with protective sleeve. Extra photos available upon request.",
-      "date": 1791409122.4590344,
+      "date": 1795909598.7553253,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -2050,6 +2248,39 @@
       "card": "MRayquaza EX  (XY7 095)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
       "seller": {
+        "name": "TaakTM",
+        "country": "Item location: France"
+      },
+      "language": "Japanese",
+      "price": 950.0,
+      "quantity": 1,
+      "condition": "NM",
+      "comment": "RAW NM",
+      "date": 1795909598.7553253,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          1050.0,
+          1794275661.6080294
+        ]
+      ],
+      "previous_quantities": [],
+      "first_date": 1791933592.680057,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
         "name": "Skarlan",
         "country": "Item location: Germany"
       },
@@ -2192,6 +2423,67 @@
       "archived": false,
       "grade_company": "",
       "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
+        "name": "Blob1Archive",
+        "country": "Item location: Sweden"
+      },
+      "language": "Japanese",
+      "price": 1010.0,
+      "quantity": 1,
+      "condition": "NM",
+      "comment": "NM. DM for photos!",
+      "date": 1795909598.7553253,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1793777871.0323815,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
+        "name": "moebiuus",
+        "country": "Item location: France"
+      },
+      "language": "Japanese",
+      "price": 1100.0,
+      "quantity": 0,
+      "condition": "MT",
+      "comment": "PSA 8",
+      "date": 1794044010.6919515,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1794044010.6919515
+        ]
+      ],
+      "first_date": 1793777871.0323815,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 8.0,
       "grade_source": "auto"
     },
     {
@@ -2379,6 +2671,34 @@
       "card": "MRayquaza EX  (XY7 095)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
       "seller": {
+        "name": "GameForce",
+        "country": "Item location: Netherlands"
+      },
+      "language": "Japanese",
+      "price": 1250.0,
+      "quantity": 1,
+      "condition": "EX",
+      "comment": "PZ.05",
+      "date": 1795909598.7553253,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1795190214.194298,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
         "name": "AkinMon",
         "country": "Item location: Germany"
       },
@@ -2419,12 +2739,37 @@
       "price": 1499.0,
       "quantity": 1,
       "condition": "NM",
-      "comment": "We buy your  cards",
-      "date": 1791409122.4590344,
+      "comment": "We buy your cards",
+      "date": 1795909598.7553253,
       "ended": false,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1791586739.5439463
+        ],
+        [
+          0,
+          1791586739.5439463
+        ],
+        [
+          1,
+          1792073838.6043625
+        ],
+        [
+          0,
+          1792073838.6043625
+        ],
+        [
+          1,
+          1794275661.6080294
+        ],
+        [
+          0,
+          1794275661.6080294
+        ]
+      ],
       "first_date": 1790696464.1361978,
       "last_date": 0.0,
       "price_is_new": false,
@@ -2440,6 +2785,34 @@
       "card": "MRayquaza EX  (XY7 095)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
       "seller": {
+        "name": "OCardGrading",
+        "country": "Item location: Portugal"
+      },
+      "language": "Japanese",
+      "price": 1500.0,
+      "quantity": 1,
+      "condition": "NM",
+      "comment": "PSA 9",
+      "date": 1795909598.7553253,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1795190214.194298,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 9.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
         "name": "lSkyL1ne",
         "country": "Item location: Germany"
       },
@@ -2448,7 +2821,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1791409122.4590344,
+      "date": 1795909598.7553253,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -2676,7 +3049,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1791409122.4590344,
+      "date": 1795909598.7553253,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -2685,7 +3058,16 @@
           1787624945.2252302
         ]
       ],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1795371767.5697412
+        ],
+        [
+          0,
+          1795371767.5697412
+        ]
+      ],
       "first_date": 1787275378.3530152,
       "last_date": 0.0,
       "price_is_new": false,
@@ -2878,6 +3260,48 @@
       "card": "MRayquaza EX  (XY7 095)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
       "seller": {
+        "name": "Traunfugil",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 2050.0,
+      "quantity": 0,
+      "condition": "MT",
+      "comment": "POP 90. will be gone soon",
+      "date": 1794822699.623874,
+      "ended": true,
+      "new": false,
+      "previous_prices": [
+        [
+          2650.0,
+          1793913780.2242036
+        ],
+        [
+          2350.0,
+          1794275661.6080294
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1794822699.623874
+        ]
+      ],
+      "first_date": 1793607706.296314,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
         "name": "headslayer1",
         "country": "Item location: Belgium"
       },
@@ -3008,6 +3432,34 @@
       "card": "MRayquaza EX  (XY7 095)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
       "seller": {
+        "name": "CollectoApp",
+        "country": "Item location: Italy"
+      },
+      "language": "Japanese",
+      "price": 2600.0,
+      "quantity": 1,
+      "condition": "NM",
+      "comment": "Graad 9.5",
+      "date": 1795909598.7553253,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1795537395.3919554,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
         "name": "Tolax96",
         "country": "Item location: Italy"
       },
@@ -3041,14 +3493,19 @@
       },
       "language": "Japanese",
       "price": 3000.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "MT",
       "comment": "Psa9",
-      "date": 1791409122.4590344,
-      "ended": false,
+      "date": 1794275661.6080294,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1794275661.6080294
+        ]
+      ],
       "first_date": 1785439703.2343717,
       "last_date": 0.0,
       "price_is_new": false,
@@ -3058,6 +3515,109 @@
       "archived": false,
       "grade_company": "PSA",
       "grade": 9.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
+        "name": "Traunfugil",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 3200.0,
+      "quantity": 0,
+      "condition": "MT",
+      "comment": "PSA 9 UNLIMITED - DM for Offers / Trade in Germany possible",
+      "date": 1793276642.240753,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1793276642.240753
+        ]
+      ],
+      "first_date": 1793276642.240753,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 9.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
+        "name": "eternalmoment",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 3200.0,
+      "quantity": 0,
+      "condition": "MT",
+      "comment": "PSA 9 UNLIMITED - DM for Offers / Trade in Germany possible",
+      "date": 1793083074.7951446,
+      "ended": true,
+      "new": false,
+      "previous_prices": [
+        [
+          3500.0,
+          1791586739.5439463
+        ],
+        [
+          3800.0,
+          1792803575.6035042
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1793083074.7951446
+        ]
+      ],
+      "first_date": 1791586739.5439463,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 9.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
+        "name": "Rekoko",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 3500.0,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "PSA 10 | 166527134",
+      "date": 1795909598.7553253,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1794822699.623874,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 10.0,
       "grade_source": "auto"
     },
     {
@@ -3196,16 +3756,49 @@
       "card": "MRayquaza EX  (XY7 095)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
       "seller": {
+        "name": "tokyoPSA",
+        "country": "Item location: France"
+      },
+      "language": "Japanese",
+      "price": 4492.0,
+      "quantity": 0,
+      "condition": "MT",
+      "comment": "PSA 10 cert 159877207 - exact slab front and back shown",
+      "date": 1793607706.296314,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1793607706.296314
+        ]
+      ],
+      "first_date": 1791933592.680057,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MRayquaza EX  (XY7 095)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_MRayquaza-EX",
+      "seller": {
         "name": "AANDKJAPAN22",
         "country": "Item location: France"
       },
       "language": "Japanese",
       "price": 4492.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "MT",
       "comment": "PSA 10 cert 159877207 - exact slab front and back shown",
-      "date": 1791409122.4590344,
-      "ended": false,
+      "date": 1791761482.606565,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -3213,7 +3806,12 @@
           1790367495.685341
         ]
       ],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1791761482.606565
+        ]
+      ],
       "first_date": 1790367495.685341,
       "last_date": 0.0,
       "price_is_new": false,
@@ -3354,11 +3952,11 @@
       },
       "language": "Japanese",
       "price": 4999.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "MT",
       "comment": "PSA 10 1.Edition POP 1200",
-      "date": 1791409122.4590344,
-      "ended": false,
+      "date": 1795537395.3919554,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -3430,6 +4028,18 @@
         [
           0,
           1787975986.2973626
+        ],
+        [
+          1,
+          1793083074.7951446
+        ],
+        [
+          0,
+          1793083074.7951446
+        ],
+        [
+          1,
+          1795537395.3919554
         ]
       ],
       "first_date": 1771425662.527364,
@@ -3452,16 +4062,20 @@
       },
       "language": "Japanese",
       "price": 5000.0,
-      "quantity": 0,
+      "quantity": 1,
       "condition": "NM",
-      "comment": "PSA 10 (Option to ship from the EU)",
-      "date": 1788299874.5760252,
-      "ended": true,
+      "comment": "PSA 10",
+      "date": 1795909598.7553253,
+      "ended": false,
       "new": false,
       "previous_prices": [],
       "previous_quantities": [
         [
           1,
+          1788299874.5760252
+        ],
+        [
+          0,
           1788299874.5760252
         ]
       ],
@@ -3521,7 +4135,7 @@
       "quantity": 1,
       "condition": "MT",
       "comment": "PSA 10 cert 159877207 - exact slab front and back shown",
-      "date": 1791409122.4590344,
+      "date": 1795909598.7553253,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -3613,14 +4227,19 @@
       },
       "language": "Japanese",
       "price": 6200.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "MT",
       "comment": "Psa10",
-      "date": 1791409122.4590344,
-      "ended": false,
+      "date": 1794275661.6080294,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1794275661.6080294
+        ]
+      ],
       "first_date": 1785439703.2343717,
       "last_date": 0.0,
       "price_is_new": false,
@@ -3777,12 +4396,12 @@
         "country": "Item location: United Kingdom"
       },
       "language": "Japanese",
-      "price": 12140.74,
-      "quantity": 1,
+      "price": 12224.99,
+      "quantity": 0,
       "condition": "MT",
       "comment": "PSA 10 - Unlimited - Listening to offers",
-      "date": 1791409122.4590344,
-      "ended": false,
+      "date": 1792494619.058109,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -4160,6 +4779,30 @@
         [
           12139.3,
           1791297212.4006186
+        ],
+        [
+          12140.74,
+          1791409122.4590344
+        ],
+        [
+          12150.73,
+          1791586739.5439463
+        ],
+        [
+          12165.15,
+          1791761482.606565
+        ],
+        [
+          12192.44,
+          1791933592.680057
+        ],
+        [
+          12172.98,
+          1792073838.6043625
+        ],
+        [
+          12214.17,
+          1792239632.62749
         ]
       ],
       "previous_quantities": [
@@ -4170,11 +4813,15 @@
         [
           0,
           1780973426.3900166
+        ],
+        [
+          1,
+          1792494619.058109
         ]
       ],
       "first_date": 1716880882.0309818,
       "last_date": 0.0,
-      "price_is_new": true,
+      "price_is_new": false,
       "quantity_change": 0,
       "first_ed": 0,
       "reverse_holo": 0,
@@ -4195,7 +4842,7 @@
       "quantity": 1,
       "condition": "MT",
       "comment": "PSA 10. UNLIMITED. POP 276. Open to offers.",
-      "date": 1791409122.4590344,
+      "date": 1795909598.7553253,
       "ended": false,
       "new": false,
       "previous_prices": [],

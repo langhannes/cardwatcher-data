@@ -12,9 +12,9 @@
   ],
   "only_germany": "False",
   "market_language": "",
-  "available": 7,
+  "available": 5,
   "available_graded": 1,
-  "sold": 0,
+  "sold": 1,
   "inserted": 0,
   "listings": [
     {
@@ -158,11 +158,11 @@
       },
       "language": "Japanese",
       "price": 250.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "LP",
       "comment": "",
-      "date": 1791425447.8494084,
-      "ended": false,
+      "date": 1792321300.9194472,
+      "ended": true,
       "new": false,
       "previous_prices": [],
       "previous_quantities": [
@@ -181,6 +181,10 @@
         [
           0,
           1790109272.9005382
+        ],
+        [
+          1,
+          1792321300.9194472
         ]
       ],
       "first_date": 1788413568.3605003,
@@ -203,12 +207,12 @@
       },
       "language": "Japanese",
       "price": 300.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "LP",
       "comment": "",
-      "date": 1791425447.8494084,
-      "ended": false,
-      "new": false,
+      "date": 1795808989.3750682,
+      "ended": true,
+      "new": true,
       "previous_prices": [],
       "previous_quantities": [
         [
@@ -226,12 +230,32 @@
         [
           0,
           1786247192.4354556
+        ],
+        [
+          1,
+          1791776261.9722302
+        ],
+        [
+          0,
+          1791776261.9722302
+        ],
+        [
+          1,
+          1794291305.5650702
+        ],
+        [
+          0,
+          1794291305.5650702
+        ],
+        [
+          1,
+          1795808989.3750682
         ]
       ],
       "first_date": 1779665299.4197052,
       "last_date": 0.0,
       "price_is_new": false,
-      "quantity_change": 0,
+      "quantity_change": -1,
       "first_ed": 0,
       "reverse_holo": 0,
       "archived": false,
@@ -251,7 +275,7 @@
       "quantity": 1,
       "condition": "EX",
       "comment": "[GRAAD 6.5] THE CARDS YOU WANT",
-      "date": 1791425447.8494084,
+      "date": 1795922630.5405333,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -280,21 +304,58 @@
       "card": "MLucario EX  (BXY 176)",
       "canonical_name": "Pokemon_Products_Singles_The-Best-of-XY_MLucario-EX-V2",
       "seller": {
+        "name": "JH-Systems",
+        "country": "Item location: Netherlands"
+      },
+      "language": "Japanese",
+      "price": 475.0,
+      "quantity": 0,
+      "condition": "NM",
+      "comment": "",
+      "date": 1794291305.5650702,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1794291305.5650702
+        ]
+      ],
+      "first_date": 1794291305.5650702,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MLucario EX  (BXY 176)",
+      "canonical_name": "Pokemon_Products_Singles_The-Best-of-XY_MLucario-EX-V2",
+      "seller": {
         "name": "Dbw20",
         "country": "Item location: Netherlands"
       },
       "language": "Japanese",
-      "price": 500.0,
+      "price": 600.0,
       "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1791425447.8494084,
+      "date": 1795922630.5405333,
       "ended": false,
       "new": false,
       "previous_prices": [
         [
           400.0,
           1780036815.4469824
+        ],
+        [
+          500.0,
+          1793929270.0431914
         ]
       ],
       "previous_quantities": [
@@ -326,11 +387,11 @@
         "country": "Item location: United Kingdom"
       },
       "language": "Japanese",
-      "price": 607.49,
+      "price": 616.88,
       "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1791425447.8494084,
+      "date": 1795922630.5405333,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -485,6 +546,82 @@
         [
           607.03,
           1791313823.807464
+        ],
+        [
+          607.49,
+          1791425447.8494084
+        ],
+        [
+          608.32,
+          1791601705.2018158
+        ],
+        [
+          608.36,
+          1791776261.9722302
+        ],
+        [
+          609.65,
+          1792147853.3381028
+        ],
+        [
+          610.77,
+          1792321300.9194472
+        ],
+        [
+          611.32,
+          1792511270.2350378
+        ],
+        [
+          614.16,
+          1792682863.728119
+        ],
+        [
+          614.93,
+          1793099558.9823048
+        ],
+        [
+          615.59,
+          1793293057.7555969
+        ],
+        [
+          617.33,
+          1793623855.1432538
+        ],
+        [
+          616.4,
+          1793795976.4706168
+        ],
+        [
+          617.47,
+          1793929270.0431914
+        ],
+        [
+          617.33,
+          1794059711.0011964
+        ],
+        [
+          616.88,
+          1794291305.5650702
+        ],
+        [
+          617.29,
+          1794841548.8535287
+        ],
+        [
+          614.75,
+          1795205757.9433444
+        ],
+        [
+          614.42,
+          1795386989.0879467
+        ],
+        [
+          615.48,
+          1795553429.364281
+        ],
+        [
+          615.45,
+          1795808989.3750682
         ]
       ],
       "previous_quantities": [
@@ -583,34 +720,6 @@
       "card": "MLucario EX  (BXY 176)",
       "canonical_name": "Pokemon_Products_Singles_The-Best-of-XY_MLucario-EX-V2",
       "seller": {
-        "name": "MrMimeTCG",
-        "country": "Item location: Germany"
-      },
-      "language": "Japanese",
-      "price": 1500.0,
-      "quantity": 1,
-      "condition": "MT",
-      "comment": "PSA 10 POP 358",
-      "date": 1791425447.8494084,
-      "ended": false,
-      "new": false,
-      "previous_prices": [],
-      "previous_quantities": [],
-      "first_date": 1789045162.8956518,
-      "last_date": 0.0,
-      "price_is_new": false,
-      "quantity_change": 0,
-      "first_ed": 0,
-      "reverse_holo": 0,
-      "archived": false,
-      "grade_company": "PSA",
-      "grade": 10.0,
-      "grade_source": "auto"
-    },
-    {
-      "card": "MLucario EX  (BXY 176)",
-      "canonical_name": "Pokemon_Products_Singles_The-Best-of-XY_MLucario-EX-V2",
-      "seller": {
         "name": "Cesarvlasov",
         "country": "Item location: Spain"
       },
@@ -619,7 +728,7 @@
       "quantity": 1,
       "condition": "MT",
       "comment": "PSA \"10\"",
-      "date": 1791425447.8494084,
+      "date": 1795922630.5405333,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -633,6 +742,43 @@
       "archived": false,
       "grade_company": "",
       "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MLucario EX  (BXY 176)",
+      "canonical_name": "Pokemon_Products_Singles_The-Best-of-XY_MLucario-EX-V2",
+      "seller": {
+        "name": "MrMimeTCG",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 2100.0,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "PSA 10 POP 358",
+      "date": 1795922630.5405333,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          1500.0,
+          1792511270.2350378
+        ],
+        [
+          1800.0,
+          1793623855.1432538
+        ]
+      ],
+      "previous_quantities": [],
+      "first_date": 1789045162.8956518,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 10.0,
       "grade_source": "auto"
     }
   ]

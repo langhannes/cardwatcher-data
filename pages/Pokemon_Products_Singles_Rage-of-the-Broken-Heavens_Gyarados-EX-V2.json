@@ -11,8 +11,8 @@
   ],
   "only_germany": "False",
   "market_language": "",
-  "available": 13,
-  "available_graded": 1,
+  "available": 10,
+  "available_graded": 0,
   "sold": 0,
   "inserted": 0,
   "listings": [
@@ -56,7 +56,7 @@
       "quantity": 1,
       "condition": "PO",
       "comment": "",
-      "date": 1791424247.420118,
+      "date": 1795921544.456628,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -165,11 +165,11 @@
       },
       "language": "Korean",
       "price": 95.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "EX",
       "comment": "",
-      "date": 1791424247.420118,
-      "ended": false,
+      "date": 1792320182.3896954,
+      "ended": true,
       "new": false,
       "previous_prices": [],
       "previous_quantities": [
@@ -180,6 +180,10 @@
         [
           0,
           1785865388.6036384
+        ],
+        [
+          1,
+          1792320182.3896954
         ]
       ],
       "first_date": 1780104501.400017,
@@ -352,14 +356,19 @@
       },
       "language": "Korean",
       "price": 130.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "MT",
       "comment": "",
-      "date": 1791424247.420118,
-      "ended": false,
+      "date": 1792147019.7813947,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1792147019.7813947
+        ]
+      ],
       "first_date": 1761774828.6307735,
       "last_date": 0.0,
       "price_is_new": false,
@@ -375,24 +384,46 @@
       "card": "Gyarados EX  (XY9 081)",
       "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
       "seller": {
-        "name": "AFGAMES",
-        "country": "Item location: Italy"
+        "name": "PokekaTCG",
+        "country": "Item location: Germany"
       },
-      "language": "Korean",
-      "price": 130.0,
-      "quantity": 0,
-      "condition": "NM",
-      "comment": "",
-      "date": 1770302990.574447,
-      "ended": true,
+      "language": "Japanese",
+      "price": 139.99,
+      "quantity": 1,
+      "condition": "LP",
+      "comment": "Fast Ship · VAT Incl · Sleeve Toploader · white lines from scanner · #485",
+      "date": 1795921544.456628,
+      "ended": false,
       "new": false,
-      "previous_prices": [],
-      "previous_quantities": [],
-      "first_date": 1761774828.6307735,
+      "previous_prices": [
+        [
+          169.99,
+          1790882331.5397491
+        ],
+        [
+          164.99,
+          1793292130.4521446
+        ],
+        [
+          159.99,
+          1795807715.4451456
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1782233266.479136
+        ],
+        [
+          0,
+          1782233266.479136
+        ]
+      ],
+      "first_date": 1780542711.6774826,
       "last_date": 0.0,
-      "price_is_new": false,
+      "price_is_new": true,
       "quantity_change": 0,
-      "first_ed": 0,
+      "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
       "grade_company": "",
@@ -492,6 +523,39 @@
       "card": "Gyarados EX  (XY9 081)",
       "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
       "seller": {
+        "name": "CardtopiaPoke",
+        "country": "Item location: Netherlands"
+      },
+      "language": "Japanese",
+      "price": 150.0,
+      "quantity": 0,
+      "condition": "LP",
+      "comment": "Sleeve + Toploader! Quick shipping!",
+      "date": 1793623060.9536011,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1793623060.9536011
+        ]
+      ],
+      "first_date": 1792818687.1522386,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Gyarados EX  (XY9 081)",
+      "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
+      "seller": {
         "name": "chrisz6",
         "country": "Item location: Italy"
       },
@@ -563,79 +627,25 @@
       "card": "Gyarados EX  (XY9 081)",
       "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
       "seller": {
-        "name": "PokekaTCG",
-        "country": "Item location: Germany"
+        "name": "ChimeraTrading",
+        "country": "Item location: Italy"
       },
       "language": "Japanese",
-      "price": 164.99,
-      "quantity": 1,
-      "condition": "LP",
-      "comment": "Fast Ship · VAT Incl · Sleeve Toploader · white lines from scanner · #485",
-      "date": 1791424247.420118,
-      "ended": false,
-      "new": false,
-      "previous_prices": [
-        [
-          169.99,
-          1790882331.5397491
-        ]
-      ],
-      "previous_quantities": [
-        [
-          1,
-          1782233266.479136
-        ],
-        [
-          0,
-          1782233266.479136
-        ]
-      ],
-      "first_date": 1780542711.6774826,
-      "last_date": 0.0,
-      "price_is_new": false,
-      "quantity_change": 0,
-      "first_ed": 1,
-      "reverse_holo": 0,
-      "archived": false,
-      "grade_company": "",
-      "grade": null,
-      "grade_source": "auto"
-    },
-    {
-      "card": "Gyarados EX  (XY9 081)",
-      "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
-      "seller": {
-        "name": "CyCardSeller",
-        "country": "Item location: Cyprus"
-      },
-      "language": "Japanese",
-      "price": 168.0,
-      "quantity": 1,
-      "condition": "GD",
-      "comment": "Takes 2 weeks to ship",
-      "date": 1791424247.420118,
-      "ended": false,
+      "price": 164.94,
+      "quantity": 0,
+      "condition": "PL",
+      "comment": "SHOWCASE",
+      "date": 1795552626.3614671,
+      "ended": true,
       "new": false,
       "previous_prices": [],
       "previous_quantities": [
         [
           1,
-          1787487052.0888596
-        ],
-        [
-          0,
-          1787487052.0888596
-        ],
-        [
-          1,
-          1790713425.1401095
-        ],
-        [
-          0,
-          1790713425.1401095
+          1795552626.3614671
         ]
       ],
-      "first_date": 1787306969.4481144,
+      "first_date": 1793928426.7818847,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
@@ -654,12 +664,12 @@
         "country": "Item location: Italy"
       },
       "language": "Japanese",
-      "price": 169.94,
-      "quantity": 1,
+      "price": 164.94,
+      "quantity": 0,
       "condition": "PL",
       "comment": "SHOWCASE",
-      "date": 1791424247.420118,
-      "ended": false,
+      "date": 1792945162.3540957,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -809,9 +819,18 @@
         [
           539.8,
           1783361913.0150154
+        ],
+        [
+          169.94,
+          1792681897.96201
         ]
       ],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1792945162.3540957
+        ]
+      ],
       "first_date": 1769116692.3281152,
       "last_date": 0.0,
       "price_is_new": false,
@@ -901,6 +920,165 @@
       "card": "Gyarados EX  (XY9 081)",
       "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
       "seller": {
+        "name": "Baziru-Senpai",
+        "country": "Item location: Netherlands"
+      },
+      "language": "Korean",
+      "price": 174.99,
+      "quantity": 1,
+      "condition": "EX",
+      "comment": "Open for offers.",
+      "date": 1795921544.456628,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1793795212.21556,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Gyarados EX  (XY9 081)",
+      "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
+      "seller": {
+        "name": "Baziru-Senpai",
+        "country": "Item location: Netherlands"
+      },
+      "language": "Korean",
+      "price": 174.99,
+      "quantity": 0,
+      "condition": "NM",
+      "comment": "Beautiful card",
+      "date": 1793623060.9536011,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1793623060.9536011
+        ]
+      ],
+      "first_date": 1793623060.9536011,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Gyarados EX  (XY9 081)",
+      "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
+      "seller": {
+        "name": "Eldar-Caen",
+        "country": "Item location: France"
+      },
+      "language": "Korean",
+      "price": 180.0,
+      "quantity": 1,
+      "condition": "NM",
+      "comment": "2015-12-11 - XY9-081",
+      "date": 1795921544.456628,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1795204762.279899,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Gyarados EX  (XY9 081)",
+      "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
+      "seller": {
+        "name": "CyCardSeller",
+        "country": "Item location: Cyprus"
+      },
+      "language": "Japanese",
+      "price": 180.0,
+      "quantity": 0,
+      "condition": "GD",
+      "comment": "Takes 2 weeks to ship & free shipping",
+      "date": 1793292130.4521446,
+      "ended": true,
+      "new": false,
+      "previous_prices": [
+        [
+          168.0,
+          1791600933.937575
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1787487052.0888596
+        ],
+        [
+          0,
+          1787487052.0888596
+        ],
+        [
+          1,
+          1790713425.1401095
+        ],
+        [
+          0,
+          1790713425.1401095
+        ],
+        [
+          1,
+          1791600933.937575
+        ],
+        [
+          0,
+          1791600933.937575
+        ],
+        [
+          1,
+          1792681897.96201
+        ],
+        [
+          0,
+          1792681897.96201
+        ],
+        [
+          1,
+          1793292130.4521446
+        ]
+      ],
+      "first_date": 1787306969.4481144,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Gyarados EX  (XY9 081)",
+      "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
+      "seller": {
         "name": "kartenschmiede",
         "country": "Item location: Germany"
       },
@@ -942,7 +1120,7 @@
       "quantity": 1,
       "condition": "EX",
       "comment": "ask for pics - fast & save shipping - check out my other cards",
-      "date": 1791424247.420118,
+      "date": 1795921544.456628,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -965,6 +1143,85 @@
         ]
       ],
       "first_date": 1786575194.8008893,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Gyarados EX  (XY9 081)",
+      "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
+      "seller": {
+        "name": "AFGAMES",
+        "country": "Item location: Italy"
+      },
+      "language": "Korean",
+      "price": 200.0,
+      "quantity": 1,
+      "condition": "NM",
+      "comment": "",
+      "date": 1795921544.456628,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          130.0,
+          1770302990.574447
+        ]
+      ],
+      "previous_quantities": [
+        [
+          0,
+          1770302990.574447
+        ]
+      ],
+      "first_date": 1761774828.6307735,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Gyarados EX  (XY9 081)",
+      "canonical_name": "Pokemon_Products_Singles_Rage-of-the-Broken-Heavens_Gyarados-EX-V2",
+      "seller": {
+        "name": "Wumpa",
+        "country": "Item location: Italy"
+      },
+      "language": "Japanese",
+      "price": 200.0,
+      "quantity": 0,
+      "condition": "GD",
+      "comment": "",
+      "date": 1795386191.7069116,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1792818687.1522386
+        ],
+        [
+          0,
+          1792818687.1522386
+        ],
+        [
+          1,
+          1795386191.7069116
+        ]
+      ],
+      "first_date": 1792818687.1522386,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
@@ -1033,14 +1290,19 @@
       },
       "language": "Japanese",
       "price": 219.99,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "EX",
       "comment": "Many Japanese Vintage Singles&Graded cards available!",
-      "date": 1791424247.420118,
-      "ended": false,
+      "date": 1793292130.4521446,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1793292130.4521446
+        ]
+      ],
       "first_date": 1781727258.3021774,
       "last_date": 0.0,
       "price_is_new": false,
@@ -1064,11 +1326,20 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "Pakced myself in Japan - booster fresh - comes in top loader",
-      "date": 1791424247.420118,
+      "date": 1795921544.456628,
       "ended": false,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1791600933.937575
+        ],
+        [
+          0,
+          1791600933.937575
+        ]
+      ],
       "first_date": 1791313160.668662,
       "last_date": 0.0,
       "price_is_new": false,
@@ -1092,7 +1363,7 @@
       "quantity": 1,
       "condition": "EX",
       "comment": "EXC+ | B7",
-      "date": 1791424247.420118,
+      "date": 1795921544.456628,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -1125,7 +1396,7 @@
       "quantity": 1,
       "condition": "EX",
       "comment": "(*) Free shipping! / T54",
-      "date": 1791424247.420118,
+      "date": 1795921544.456628,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -1149,23 +1420,43 @@
         "country": "Item location: Germany"
       },
       "language": "Japanese",
-      "price": 246.75,
-      "quantity": 0,
+      "price": 240.0,
+      "quantity": 1,
       "condition": "GD",
-      "comment": "many more cards",
-      "date": 1788007615.714255,
-      "ended": true,
+      "comment": "SB",
+      "date": 1795921544.456628,
+      "ended": false,
       "new": false,
       "previous_prices": [
         [
           300.0,
           1784431926.2533338
+        ],
+        [
+          246.75,
+          1788007615.714255
+        ],
+        [
+          275.0,
+          1793098695.200943
         ]
       ],
       "previous_quantities": [
         [
           1,
           1788007615.714255
+        ],
+        [
+          0,
+          1788007615.714255
+        ],
+        [
+          1,
+          1793098695.200943
+        ],
+        [
+          0,
+          1793098695.200943
         ]
       ],
       "first_date": 1780027203.2623382,
@@ -1244,14 +1535,19 @@
       },
       "language": "Japanese",
       "price": 275.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "back exc+",
       "date": 1791424247.420118,
-      "ended": false,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1791424247.420118
+        ]
+      ],
       "first_date": 1790557965.2115283,
       "last_date": 0.0,
       "price_is_new": false,
@@ -1507,11 +1803,11 @@
       },
       "language": "Japanese",
       "price": 420.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "BGS 9.5 -> Centering 9 / Edges 9.5 / Corners 10 / Surface 10 / Pics via request :)",
-      "date": 1791424247.420118,
-      "ended": false,
+      "date": 1794290281.3679051,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -1519,7 +1815,12 @@
           1780542711.6774826
         ]
       ],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1794290281.3679051
+        ]
+      ],
       "first_date": 1777497659.8795855,
       "last_date": 0.0,
       "price_is_new": false,

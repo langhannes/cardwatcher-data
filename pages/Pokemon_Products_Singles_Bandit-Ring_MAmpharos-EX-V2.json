@@ -11,9 +11,9 @@
   ],
   "only_germany": false,
   "market_language": "",
-  "available": 3,
-  "available_graded": 0,
-  "sold": 1,
+  "available": 5,
+  "available_graded": 1,
+  "sold": 0,
   "inserted": 0,
   "listings": [
     {
@@ -61,7 +61,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1791408580.9265864,
+      "date": 1795909100.8460026,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -89,11 +89,20 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1791408580.9265864,
+      "date": 1795909100.8460026,
       "ended": false,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1794822023.299625
+        ],
+        [
+          0,
+          1794822023.299625
+        ]
+      ],
       "first_date": 1778882118.815339,
       "last_date": 0.0,
       "price_is_new": false,
@@ -147,23 +156,27 @@
       },
       "language": "Japanese",
       "price": 200.0,
-      "quantity": 0,
+      "quantity": 1,
       "condition": "NM",
       "comment": "Amazing Condition. Ask for more Pictures if interested.",
-      "date": 1791296762.33496,
-      "ended": true,
-      "new": true,
+      "date": 1795909100.8460026,
+      "ended": false,
+      "new": false,
       "previous_prices": [],
       "previous_quantities": [
         [
           1,
+          1791296762.33496
+        ],
+        [
+          0,
           1791296762.33496
         ]
       ],
       "first_date": 1778882118.815339,
       "last_date": 0.0,
       "price_is_new": false,
-      "quantity_change": -1,
+      "quantity_change": 0,
       "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
@@ -212,14 +225,19 @@
         "country": "Item location: Germany"
       },
       "language": "Japanese",
-      "price": 250.0,
-      "quantity": 0,
+      "price": 350.0,
+      "quantity": 1,
       "condition": "MT",
       "comment": "PSA 9 / + 100 other Articles for sale",
-      "date": 1789726951.354485,
-      "ended": true,
+      "date": 1795909100.8460026,
+      "ended": false,
       "new": false,
-      "previous_prices": [],
+      "previous_prices": [
+        [
+          250.0,
+          1789726951.354485
+        ]
+      ],
       "previous_quantities": [
         [
           1,
@@ -231,6 +249,10 @@
         ],
         [
           1,
+          1789726951.354485
+        ],
+        [
+          0,
           1789726951.354485
         ]
       ],
@@ -257,7 +279,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "Gradé PCA 9.5 boitier neuf",
-      "date": 1791408580.9265864,
+      "date": 1795909100.8460026,
       "ended": false,
       "new": false,
       "previous_prices": [],

@@ -11,8 +11,8 @@
   ],
   "only_germany": "False",
   "market_language": "",
-  "available": 9,
-  "available_graded": 1,
+  "available": 7,
+  "available_graded": 0,
   "sold": 0,
   "inserted": 0,
   "listings": [
@@ -240,11 +240,11 @@
         "country": "Item location: Germany"
       },
       "language": "Japanese",
-      "price": 128.99,
+      "price": 119.99,
       "quantity": 1,
       "condition": "PL",
       "comment": "Fast Ship · VAT Incl · Sleeve Toploader · white lines from scanner · #119",
-      "date": 1791391370.241123,
+      "date": 1795957243.1350102,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -259,6 +259,10 @@
         [
           132.98,
           1788605502.8719707
+        ],
+        [
+          128.99,
+          1792223354.462885
         ]
       ],
       "previous_quantities": [
@@ -290,14 +294,19 @@
         "country": "Item location: Germany"
       },
       "language": "Japanese",
-      "price": 128.99,
+      "price": 119.99,
       "quantity": 1,
       "condition": "PL",
       "comment": "Fast Ship · VAT Incl · Sleeve Toploader · white lines from scanner · #3005",
-      "date": 1791391370.241123,
+      "date": 1795957243.1350102,
       "ended": false,
       "new": false,
-      "previous_prices": [],
+      "previous_prices": [
+        [
+          128.99,
+          1792223354.462885
+        ]
+      ],
       "previous_quantities": [
         [
           1,
@@ -327,11 +336,11 @@
         "country": "Item location: Germany"
       },
       "language": "Japanese",
-      "price": 129.99,
+      "price": 124.99,
       "quantity": 1,
       "condition": "PL",
       "comment": "Sehr selten! Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.",
-      "date": 1791391370.241123,
+      "date": 1795957243.1350102,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -346,6 +355,10 @@
         [
           132.99,
           1787133341.9909184
+        ],
+        [
+          129.99,
+          1791744612.6440575
         ]
       ],
       "previous_quantities": [
@@ -356,6 +369,14 @@
         [
           0,
           1782799891.046337
+        ],
+        [
+          1,
+          1791744612.6440575
+        ],
+        [
+          0,
+          1791744612.6440575
         ]
       ],
       "first_date": 1779154203.0046954,
@@ -381,7 +402,7 @@
       "quantity": 1,
       "condition": "PL",
       "comment": "",
-      "date": 1791391370.241123,
+      "date": 1795957243.1350102,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -418,6 +439,64 @@
       "card": "N (BW2 071)",
       "canonical_name": "Pokemon_Products_Singles_Red-Collection_N-V2",
       "seller": {
+        "name": "PokekaTCG",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 199.99,
+      "quantity": 1,
+      "condition": "GD",
+      "comment": "Fast Ship · VAT Incl · Sleeve Toploader · white lines from scanner · #728",
+      "date": 1795957243.1350102,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          199.97,
+          1777631660.727682
+        ],
+        [
+          249.99,
+          1792223354.462885
+        ],
+        [
+          239.99,
+          1795824695.0369058
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1777631660.727682
+        ],
+        [
+          0,
+          1777631660.727682
+        ],
+        [
+          1,
+          1782200823.0420883
+        ],
+        [
+          0,
+          1782200823.0420883
+        ]
+      ],
+      "first_date": 1770739400.3196168,
+      "last_date": 0.0,
+      "price_is_new": true,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "N (BW2 071)",
+      "canonical_name": "Pokemon_Products_Singles_Red-Collection_N-V2",
+      "seller": {
         "name": "threedays",
         "country": "Item location: Germany"
       },
@@ -432,6 +511,34 @@
       "previous_prices": [],
       "previous_quantities": [],
       "first_date": 1716278462.3130982,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "N (BW2 071)",
+      "canonical_name": "Pokemon_Products_Singles_Red-Collection_N-V2",
+      "seller": {
+        "name": "BlackPrismTCG",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 249.0,
+      "quantity": 1,
+      "condition": "GD",
+      "comment": "",
+      "date": 1795957243.1350102,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1791917914.5829537,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
@@ -540,69 +647,24 @@
       "card": "N (BW2 071)",
       "canonical_name": "Pokemon_Products_Singles_Red-Collection_N-V2",
       "seller": {
-        "name": "PokekaTCG",
-        "country": "Item location: Germany"
-      },
-      "language": "Japanese",
-      "price": 249.99,
-      "quantity": 1,
-      "condition": "GD",
-      "comment": "Fast Ship · VAT Incl · Sleeve Toploader · white lines from scanner · #728",
-      "date": 1791391370.241123,
-      "ended": false,
-      "new": false,
-      "previous_prices": [
-        [
-          199.97,
-          1777631660.727682
-        ]
-      ],
-      "previous_quantities": [
-        [
-          1,
-          1777631660.727682
-        ],
-        [
-          0,
-          1777631660.727682
-        ],
-        [
-          1,
-          1782200823.0420883
-        ],
-        [
-          0,
-          1782200823.0420883
-        ]
-      ],
-      "first_date": 1770739400.3196168,
-      "last_date": 0.0,
-      "price_is_new": false,
-      "quantity_change": 0,
-      "first_ed": 1,
-      "reverse_holo": 0,
-      "archived": false,
-      "grade_company": "",
-      "grade": null,
-      "grade_source": "auto"
-    },
-    {
-      "card": "N (BW2 071)",
-      "canonical_name": "Pokemon_Products_Singles_Red-Collection_N-V2",
-      "seller": {
         "name": "moebiuus",
         "country": "Item location: France"
       },
       "language": "Japanese",
       "price": 260.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "EX",
       "comment": "PSA 6",
-      "date": 1791391370.241123,
-      "ended": false,
+      "date": 1793371095.420993,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1793371095.420993
+        ]
+      ],
       "first_date": 1788782863.1936104,
       "last_date": 0.0,
       "price_is_new": false,
@@ -654,7 +716,7 @@
       "quantity": 1,
       "condition": "EX",
       "comment": "",
-      "date": 1791391370.241123,
+      "date": 1795957243.1350102,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -783,11 +845,11 @@
       },
       "language": "Japanese",
       "price": 329.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "real NM",
-      "date": 1791391370.241123,
-      "ended": false,
+      "date": 1794308200.8551922,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -819,6 +881,18 @@
         [
           0,
           1789355056.0714781
+        ],
+        [
+          1,
+          1792057590.960985
+        ],
+        [
+          0,
+          1792057590.960985
+        ],
+        [
+          1,
+          1794308200.8551922
         ]
       ],
       "first_date": 1788235195.387099,
@@ -841,14 +915,19 @@
       },
       "language": "Japanese",
       "price": 349.96,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "LP",
       "comment": "GD/LP. Light dent/bend on top. Thousands of Japanese Holo's and Bulk! Old + Modern!",
-      "date": 1791391370.241123,
-      "ended": false,
+      "date": 1792790904.243141,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1792790904.243141
+        ]
+      ],
       "first_date": 1789745806.0454893,
       "last_date": 0.0,
       "price_is_new": false,

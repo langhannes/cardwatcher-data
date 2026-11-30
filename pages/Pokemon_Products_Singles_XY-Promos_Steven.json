@@ -11,8 +11,8 @@
   ],
   "only_germany": "False",
   "market_language": "",
-  "available": 2,
-  "available_graded": 1,
+  "available": 1,
+  "available_graded": 0,
   "sold": 0,
   "inserted": 0,
   "listings": [
@@ -56,6 +56,39 @@
         ]
       ],
       "first_date": 1764588838.784815,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Steven (XY-P 121)",
+      "canonical_name": "Pokemon_Products_Singles_XY-Promos_Steven",
+      "seller": {
+        "name": "CyCardSeller",
+        "country": "Item location: Cyprus"
+      },
+      "language": "Japanese",
+      "price": 300.0,
+      "quantity": 0,
+      "condition": "GD",
+      "comment": "Takes 2 weeks to ship & free shipping",
+      "date": 1793192755.1248386,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1793192755.1248386
+        ]
+      ],
+      "first_date": 1792958182.3083782,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
@@ -119,7 +152,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1791436799.3218193,
+      "date": 1795952944.14713,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -131,6 +164,22 @@
         [
           0,
           1786412808.600739
+        ],
+        [
+          1,
+          1792159569.5762181
+        ],
+        [
+          0,
+          1792159569.5762181
+        ],
+        [
+          1,
+          1792830633.234028
+        ],
+        [
+          0,
+          1792830633.234028
         ]
       ],
       "first_date": 1782305515.6990042,
@@ -186,16 +235,49 @@
       "card": "Steven (XY-P 121)",
       "canonical_name": "Pokemon_Products_Singles_XY-Promos_Steven",
       "seller": {
+        "name": "CyCardSeller",
+        "country": "Item location: Cyprus"
+      },
+      "language": "Japanese",
+      "price": 545.0,
+      "quantity": 0,
+      "condition": "MT",
+      "comment": "psa 10 free shipping takes 2 weeks to ship",
+      "date": 1793192755.1248386,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1793192755.1248386
+        ]
+      ],
+      "first_date": 1792958182.3083782,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Steven (XY-P 121)",
+      "canonical_name": "Pokemon_Products_Singles_XY-Promos_Steven",
+      "seller": {
         "name": "AntoineMarthy",
         "country": "Item location: France"
       },
       "language": "Japanese",
       "price": 549.9,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "MT",
       "comment": "psa10",
-      "date": 1791436799.3218193,
-      "ended": false,
+      "date": 1795564111.458168,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -227,6 +309,10 @@
         [
           0,
           1786412808.600739
+        ],
+        [
+          1,
+          1795564111.458168
         ]
       ],
       "first_date": 1768161211.1724255,

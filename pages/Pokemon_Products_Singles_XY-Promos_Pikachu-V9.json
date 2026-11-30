@@ -11,9 +11,9 @@
   ],
   "only_germany": "False",
   "market_language": "",
-  "available": 6,
+  "available": 5,
   "available_graded": 3,
-  "sold": 0,
+  "sold": 1,
   "inserted": 0,
   "listings": [
     {
@@ -713,14 +713,19 @@
       },
       "language": "Japanese",
       "price": 1500.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "PL",
       "comment": "contact me fro videos and pictures",
-      "date": 1791435391.441591,
-      "ended": false,
+      "date": 1793303192.3942792,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1793303192.3942792
+        ]
+      ],
       "first_date": 1784405552.107691,
       "last_date": 0.0,
       "price_is_new": false,
@@ -990,6 +995,44 @@
       "card": "Pikachu  (XY-P 090)",
       "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
       "seller": {
+        "name": "GZCARDS-AB",
+        "country": "Item location: Sweden"
+      },
+      "language": "Japanese",
+      "price": 2200.0,
+      "quantity": 0,
+      "condition": "NM",
+      "comment": "PSA 7",
+      "date": 1792331003.4506054,
+      "ended": true,
+      "new": false,
+      "previous_prices": [
+        [
+          2500.0,
+          1792158207.7603061
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1792331003.4506054
+        ]
+      ],
+      "first_date": 1791324631.8235261,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 7.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Pikachu  (XY-P 090)",
+      "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
+      "seller": {
         "name": "Flash-cards",
         "country": "Item location: Belgium"
       },
@@ -1147,34 +1190,6 @@
       "archived": false,
       "grade_company": "BGS",
       "grade": 8.5,
-      "grade_source": "auto"
-    },
-    {
-      "card": "Pikachu  (XY-P 090)",
-      "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
-      "seller": {
-        "name": "GZCARDS-AB",
-        "country": "Item location: Sweden"
-      },
-      "language": "Japanese",
-      "price": 2500.0,
-      "quantity": 1,
-      "condition": "NM",
-      "comment": "PSA 7",
-      "date": 1791435391.441591,
-      "ended": false,
-      "new": false,
-      "previous_prices": [],
-      "previous_quantities": [],
-      "first_date": 1791324631.8235261,
-      "last_date": 0.0,
-      "price_is_new": false,
-      "quantity_change": 0,
-      "first_ed": 0,
-      "reverse_holo": 0,
-      "archived": false,
-      "grade_company": "PSA",
-      "grade": 7.0,
       "grade_source": "auto"
     },
     {
@@ -1367,6 +1382,48 @@
       "card": "Pikachu  (XY-P 090)",
       "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
       "seller": {
+        "name": "Earrgh",
+        "country": "Item location: Italy"
+      },
+      "language": "Japanese",
+      "price": 4000.0,
+      "quantity": 0,
+      "condition": "EX",
+      "comment": "Ask for fotos. incredible card",
+      "date": 1794070084.8822231,
+      "ended": true,
+      "new": false,
+      "previous_prices": [
+        [
+          3500.0,
+          1790397356.5768778
+        ],
+        [
+          4500.0,
+          1791611293.1096168
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1794070084.8822231
+        ]
+      ],
+      "first_date": 1789931451.9733026,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Pikachu  (XY-P 090)",
+      "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
+      "seller": {
         "name": "Gamecash71",
         "country": "Item location: France"
       },
@@ -1395,39 +1452,6 @@
       "card": "Pikachu  (XY-P 090)",
       "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
       "seller": {
-        "name": "Earrgh",
-        "country": "Item location: Italy"
-      },
-      "language": "Japanese",
-      "price": 4500.0,
-      "quantity": 1,
-      "condition": "EX",
-      "comment": "Ask for fotos. incredible card",
-      "date": 1791435391.441591,
-      "ended": false,
-      "new": false,
-      "previous_prices": [
-        [
-          3500.0,
-          1790397356.5768778
-        ]
-      ],
-      "previous_quantities": [],
-      "first_date": 1789931451.9733026,
-      "last_date": 0.0,
-      "price_is_new": false,
-      "quantity_change": 0,
-      "first_ed": 0,
-      "reverse_holo": 0,
-      "archived": false,
-      "grade_company": "",
-      "grade": null,
-      "grade_source": "auto"
-    },
-    {
-      "card": "Pikachu  (XY-P 090)",
-      "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
-      "seller": {
         "name": "Jorgemb1988",
         "country": "Item location: Spain"
       },
@@ -1436,7 +1460,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1791435391.441591,
+      "date": 1795951527.0801542,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -1553,6 +1577,62 @@
       "card": "Pikachu  (XY-P 090)",
       "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
       "seller": {
+        "name": "Muckel92",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 5500.0,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "CGC 10",
+      "date": 1795951527.0801542,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1794300600.3413363,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "CGC",
+      "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Pikachu  (XY-P 090)",
+      "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
+      "seller": {
+        "name": "Tcgcenter-helsinki",
+        "country": "Item location: Finland"
+      },
+      "language": "Japanese",
+      "price": 5500.0,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "ACE 10 - TCG Store in Finland - Ask for more cards",
+      "date": 1795951527.0801542,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1795092998.539889,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "ACE",
+      "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Pikachu  (XY-P 090)",
+      "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
+      "seller": {
         "name": "UngradedBenjamin",
         "country": "Item location: Netherlands"
       },
@@ -1621,6 +1701,34 @@
       "archived": false,
       "grade_company": "PSA",
       "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Pikachu  (XY-P 090)",
+      "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
+      "seller": {
+        "name": "RikkPT25",
+        "country": "Item location: Finland"
+      },
+      "language": "Japanese",
+      "price": 6500.0,
+      "quantity": 1,
+      "condition": "NM",
+      "comment": "Promo! Sent in sleeve + Top loader!",
+      "date": 1795951527.0801542,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1793632896.8438292,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
       "grade_source": "auto"
     },
     {
@@ -2242,11 +2350,11 @@
         "country": "Item location: United Kingdom"
       },
       "language": "Japanese",
-      "price": 8504.85,
+      "price": 8636.29,
       "quantity": 1,
       "condition": "MT",
       "comment": "CGC GRADE PRISTINE 10",
-      "date": 1791435391.441591,
+      "date": 1795951527.0801542,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -2433,6 +2541,78 @@
         [
           8498.36,
           1791324631.8235261
+        ],
+        [
+          8504.85,
+          1791435391.441591
+        ],
+        [
+          8516.46,
+          1791611293.1096168
+        ],
+        [
+          8516.96,
+          1791785376.7737846
+        ],
+        [
+          8535.06,
+          1792158207.7603061
+        ],
+        [
+          8550.78,
+          1792331003.4506054
+        ],
+        [
+          8558.35,
+          1792521368.4909756
+        ],
+        [
+          8598.15,
+          1792692229.746202
+        ],
+        [
+          8608.96,
+          1793109202.5125556
+        ],
+        [
+          8618.19,
+          1793303192.3942792
+        ],
+        [
+          8642.49,
+          1793632896.8438292
+        ],
+        [
+          8629.58,
+          1793805795.1472054
+        ],
+        [
+          8644.58,
+          1793939190.8723423
+        ],
+        [
+          8642.49,
+          1794070084.8822231
+        ],
+        [
+          8636.29,
+          1795092998.539889
+        ],
+        [
+          8606.37,
+          1795214776.8605382
+        ],
+        [
+          8601.75,
+          1795396248.3550062
+        ],
+        [
+          8616.68,
+          1795562058.102932
+        ],
+        [
+          8616.17,
+          1795818574.8346393
         ]
       ],
       "previous_quantities": [],
@@ -2444,6 +2624,39 @@
       "reverse_holo": 0,
       "archived": false,
       "grade_company": "CGC",
+      "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Pikachu  (XY-P 090)",
+      "canonical_name": "Pokemon_Products_Singles_XY-Promos_Pikachu-V9",
+      "seller": {
+        "name": "BELLO-CARDS",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 8950.0,
+      "quantity": 0,
+      "condition": "MT",
+      "comment": "PSA10 - ORIGINAL BILD",
+      "date": 1795818574.8346393,
+      "ended": true,
+      "new": true,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1795818574.8346393
+        ]
+      ],
+      "first_date": 1791991191.917284,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": -1,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
       "grade": 10.0,
       "grade_source": "auto"
     },
@@ -2626,14 +2839,19 @@
       },
       "language": "Japanese",
       "price": 10500.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "MT",
       "comment": "Psa 10",
-      "date": 1791435391.441591,
-      "ended": false,
+      "date": 1792158207.7603061,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1792158207.7603061
+        ]
+      ],
       "first_date": 1788421659.8446362,
       "last_date": 0.0,
       "price_is_new": false,

@@ -11,10 +11,10 @@
   ],
   "only_germany": false,
   "market_language": "",
-  "available": 7,
+  "available": 8,
   "available_graded": 0,
-  "sold": 1,
-  "inserted": 0,
+  "sold": 0,
+  "inserted": 1,
   "listings": [
     {
       "card": "MAggron EX  (XY5g 076)",
@@ -28,7 +28,7 @@
       "quantity": 1,
       "condition": "PL",
       "comment": "138",
-      "date": 1791386971.2772732,
+      "date": 1796024097.1107175,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -56,7 +56,7 @@
       "quantity": 1,
       "condition": "LP",
       "comment": "135",
-      "date": 1791386971.2772732,
+      "date": 1796024097.1107175,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -122,11 +122,11 @@
       },
       "language": "Japanese",
       "price": 99.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "EX",
       "comment": "",
-      "date": 1791386971.2772732,
-      "ended": false,
+      "date": 1794260556.4070396,
+      "ended": true,
       "new": false,
       "previous_prices": [],
       "previous_quantities": [
@@ -137,6 +137,18 @@
         [
           0,
           1787299005.4564285
+        ],
+        [
+          1,
+          1793252931.1754568
+        ],
+        [
+          0,
+          1793252931.1754568
+        ],
+        [
+          1,
+          1794260556.4070396
         ]
       ],
       "first_date": 1786566283.0055714,
@@ -158,67 +170,42 @@
         "country": "Item location: Netherlands"
       },
       "language": "Japanese",
-      "price": 110.0,
-      "quantity": 0,
+      "price": 100.0,
+      "quantity": 1,
       "condition": "EX",
       "comment": "NM/EX",
-      "date": 1791274516.508672,
-      "ended": true,
-      "new": true,
+      "date": 1796024097.1107175,
+      "ended": false,
+      "new": false,
       "previous_prices": [
         [
           115.0,
           1786231259.3120556
+        ],
+        [
+          110.0,
+          1793583004.7234256
         ]
       ],
       "previous_quantities": [
         [
           1,
           1791274516.508672
-        ]
-      ],
-      "first_date": 1785220674.4064064,
-      "last_date": 0.0,
-      "price_is_new": false,
-      "quantity_change": -1,
-      "first_ed": 1,
-      "reverse_holo": 0,
-      "archived": false,
-      "grade_company": "",
-      "grade": null,
-      "grade_source": "auto"
-    },
-    {
-      "card": "MAggron EX  (XY5g 076)",
-      "canonical_name": "Pokemon_Products_Singles_Gaia-Volcano_MAggron-EX-V2",
-      "seller": {
-        "name": "MiguelTM96",
-        "country": "Item location: Spain"
-      },
-      "language": "Japanese",
-      "price": 110.0,
-      "quantity": 0,
-      "condition": "EX",
-      "comment": "EXC Little scratch on the back",
-      "date": 1789372630.8771188,
-      "ended": true,
-      "new": false,
-      "previous_prices": [],
-      "previous_quantities": [
-        [
-          1,
-          1785393647.3159823
         ],
         [
           0,
-          1785393647.3159823
+          1791274516.508672
         ],
         [
           1,
-          1789372630.8771188
+          1793583004.7234256
+        ],
+        [
+          0,
+          1793583004.7234256
         ]
       ],
-      "first_date": 1783869838.00241,
+      "first_date": 1785220674.4064064,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
@@ -237,23 +224,68 @@
         "country": "Item location: Italy"
       },
       "language": "Japanese",
-      "price": 120.0,
+      "price": 100.0,
       "quantity": 0,
       "condition": "NM",
-      "comment": "New seller",
-      "date": 1788526079.3861427,
+      "comment": "NM",
+      "date": 1793059141.036827,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1793059141.036827
+        ]
+      ],
+      "first_date": 1792888026.6023514,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MAggron EX  (XY5g 076)",
+      "canonical_name": "Pokemon_Products_Singles_Gaia-Volcano_MAggron-EX-V2",
+      "seller": {
+        "name": "corradobg",
+        "country": "Item location: Italy"
+      },
+      "language": "Japanese",
+      "price": 100.0,
+      "quantity": 0,
+      "condition": "NM",
+      "comment": "NM",
+      "date": 1792751107.3498728,
       "ended": true,
       "new": false,
       "previous_prices": [
         [
           125.0,
           1784408705.7390313
+        ],
+        [
+          120.0,
+          1788526079.3861427
         ]
       ],
       "previous_quantities": [
         [
           1,
           1788526079.3861427
+        ],
+        [
+          0,
+          1788526079.3861427
+        ],
+        [
+          1,
+          1792751107.3498728
         ]
       ],
       "first_date": 1783298805.8895893,
@@ -261,6 +293,51 @@
       "price_is_new": false,
       "quantity_change": 0,
       "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "MAggron EX  (XY5g 076)",
+      "canonical_name": "Pokemon_Products_Singles_Gaia-Volcano_MAggron-EX-V2",
+      "seller": {
+        "name": "MiguelTM96",
+        "country": "Item location: Spain"
+      },
+      "language": "Japanese",
+      "price": 110.0,
+      "quantity": 1,
+      "condition": "EX",
+      "comment": "EXC Little scratch on the back",
+      "date": 1796024097.1107175,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1785393647.3159823
+        ],
+        [
+          0,
+          1785393647.3159823
+        ],
+        [
+          1,
+          1789372630.8771188
+        ],
+        [
+          0,
+          1789372630.8771188
+        ]
+      ],
+      "first_date": 1783869838.00241,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
       "grade_company": "",
@@ -316,16 +393,33 @@
       "price": 125.0,
       "quantity": 1,
       "condition": "EX",
-      "comment": "",
-      "date": 1791386971.2772732,
+      "comment": "RELISTED! ",
+      "date": 1796024097.1107175,
       "ended": false,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1795174444.2771378
+        ],
+        [
+          0,
+          1795174444.2771378
+        ],
+        [
+          1,
+          1795639183.3510263
+        ],
+        [
+          0,
+          1795639183.3510263
+        ]
+      ],
       "first_date": 1790954863.937107,
       "last_date": 0.0,
       "price_is_new": false,
-      "quantity_change": 0,
+      "quantity_change": 1,
       "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
@@ -374,14 +468,19 @@
         "country": "Item location: Switzerland"
       },
       "language": "Japanese",
-      "price": 130.0,
+      "price": 149.9,
       "quantity": 1,
       "condition": "NM",
-      "comment": "Insta : @vt.collectors",
-      "date": 1791386971.2772732,
+      "comment": "Unlimited / Insta : @vt.collectors",
+      "date": 1796024097.1107175,
       "ended": false,
       "new": false,
-      "previous_prices": [],
+      "previous_prices": [
+        [
+          130.0,
+          1792053165.8174274
+        ]
+      ],
       "previous_quantities": [
         [
           1,
@@ -422,6 +521,14 @@
         [
           0,
           1786774155.169822
+        ],
+        [
+          1,
+          1792053165.8174274
+        ],
+        [
+          0,
+          1792053165.8174274
         ]
       ],
       "first_date": 1781668894.8060627,
@@ -535,7 +642,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "Discounts for bigger orders | Ask for pics",
-      "date": 1791386971.2772732,
+      "date": 1796024097.1107175,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -563,7 +670,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "NM+ | Discounts for bigger orders || Ask for pictures",
-      "date": 1791386971.2772732,
+      "date": 1796024097.1107175,
       "ended": false,
       "new": false,
       "previous_prices": [],

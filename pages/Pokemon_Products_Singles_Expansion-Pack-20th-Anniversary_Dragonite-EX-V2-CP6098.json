@@ -11,8 +11,8 @@
   ],
   "only_germany": "False",
   "market_language": "",
-  "available": 12,
-  "available_graded": 4,
+  "available": 14,
+  "available_graded": 5,
   "sold": 0,
   "inserted": 0,
   "listings": [
@@ -28,7 +28,7 @@
       "quantity": 1,
       "condition": "LP",
       "comment": "Le segnature sono visibili nella foto. in generale è in buone condizioni.",
-      "date": 1791416854.92604,
+      "date": 1795916442.3606274,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -56,7 +56,7 @@
       "quantity": 1,
       "condition": "PO",
       "comment": "",
-      "date": 1791416854.92604,
+      "date": 1795916442.3606274,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -84,7 +84,7 @@
       "quantity": 1,
       "condition": "EX",
       "comment": "EXCELLENT COND. WITH SLEEVE --> MANY OTHER CARDS AVAILABLE !",
-      "date": 1791416854.92604,
+      "date": 1795916442.3606274,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -109,11 +109,11 @@
       },
       "language": "Korean",
       "price": 125.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "EX",
       "comment": "STORE - ARCORE (MB)",
-      "date": 1791416854.92604,
-      "ended": false,
+      "date": 1792314210.2454178,
+      "ended": true,
       "new": false,
       "previous_prices": [],
       "previous_quantities": [
@@ -124,6 +124,10 @@
         [
           0,
           1718290886.9739716
+        ],
+        [
+          1,
+          1792314210.2454178
         ]
       ],
       "first_date": 1713720005.3086357,
@@ -146,16 +150,20 @@
       },
       "language": "Korean",
       "price": 150.0,
-      "quantity": 0,
+      "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1790703819.1875205,
-      "ended": true,
+      "date": 1795916442.3606274,
+      "ended": false,
       "new": false,
       "previous_prices": [],
       "previous_quantities": [
         [
           1,
+          1790703819.1875205
+        ],
+        [
+          0,
           1790703819.1875205
         ]
       ],
@@ -182,7 +190,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "(DIV_AM) - GTradingCards(at)",
-      "date": 1791416854.92604,
+      "date": 1795916442.3606274,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -207,11 +215,11 @@
       },
       "language": "Korean",
       "price": 165.0,
-      "quantity": 0,
+      "quantity": 1,
       "condition": "NM",
       "comment": "nm/m",
-      "date": 1787969030.4293077,
-      "ended": true,
+      "date": 1795916442.3606274,
+      "ended": false,
       "new": false,
       "previous_prices": [
         [
@@ -230,6 +238,10 @@
         ],
         [
           1,
+          1787969030.4293077
+        ],
+        [
+          0,
           1787969030.4293077
         ]
       ],
@@ -416,7 +428,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "",
-      "date": 1791416854.92604,
+      "date": 1795916442.3606274,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -441,14 +453,19 @@
       },
       "language": "Korean",
       "price": 300.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "MT",
       "comment": "",
-      "date": 1791416854.92604,
-      "ended": false,
+      "date": 1792675896.5178905,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1792675896.5178905
+        ]
+      ],
       "first_date": 1786195150.9060836,
       "last_date": 0.0,
       "price_is_new": false,
@@ -505,11 +522,20 @@
       "quantity": 1,
       "condition": "MT",
       "comment": "Pakced myself in Japan - booster fresh - comes in top loader",
-      "date": 1791416854.92604,
+      "date": 1795916442.3606274,
       "ended": false,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1793616727.4658132
+        ],
+        [
+          0,
+          1793616727.4658132
+        ]
+      ],
       "first_date": 1791304424.6133783,
       "last_date": 0.0,
       "price_is_new": false,
@@ -529,17 +555,21 @@
         "country": "Item location: Spain"
       },
       "language": "Japanese",
-      "price": 449.95,
+      "price": 439.95,
       "quantity": 1,
       "condition": "MT",
       "comment": "PSA 9",
-      "date": 1791416854.92604,
+      "date": 1795916442.3606274,
       "ended": false,
       "new": false,
       "previous_prices": [
         [
           549.95,
           1787795267.5693889
+        ],
+        [
+          449.95,
+          1792938468.7085528
         ]
       ],
       "previous_quantities": [
@@ -557,6 +587,48 @@
       "price_is_new": false,
       "quantity_change": 0,
       "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 9.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Dragonite EX  (CP6 098)",
+      "canonical_name": "Pokemon_Products_Singles_Expansion-Pack-20th-Anniversary_Dragonite-EX-V2-CP6098",
+      "seller": {
+        "name": "Faridosss",
+        "country": "Item location: Netherlands"
+      },
+      "language": "Korean",
+      "price": 449.99,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "PSA 9 | Cert 113158308",
+      "date": 1795916442.3606274,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          500.0,
+          1795198229.141135
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1795198229.141135
+        ],
+        [
+          0,
+          1795198229.141135
+        ]
+      ],
+      "first_date": 1787268378.4636588,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
       "reverse_holo": 0,
       "archived": false,
       "grade_company": "PSA",
@@ -600,28 +672,65 @@
       "card": "Dragonite EX  (CP6 098)",
       "canonical_name": "Pokemon_Products_Singles_Expansion-Pack-20th-Anniversary_Dragonite-EX-V2-CP6098",
       "seller": {
-        "name": "Faridosss",
-        "country": "Item location: Netherlands"
+        "name": "j0ly0nng",
+        "country": "Item location: United Kingdom"
       },
-      "language": "Korean",
-      "price": 500.0,
+      "language": "Japanese",
+      "price": 493.51,
       "quantity": 1,
-      "condition": "MT",
-      "comment": "PSA 9 - POP 10",
-      "date": 1791416854.92604,
+      "condition": "NM",
+      "comment": "",
+      "date": 1795916442.3606274,
       "ended": false,
       "new": false,
-      "previous_prices": [],
+      "previous_prices": [
+        [
+          493.12,
+          1793786406.6042867
+        ],
+        [
+          493.8,
+          1793921909.9662757
+        ],
+        [
+          493.86,
+          1794053034.7174733
+        ],
+        [
+          493.51,
+          1794284470.8317397
+        ],
+        [
+          493.83,
+          1794832538.0941179
+        ],
+        [
+          491.8,
+          1795198229.141135
+        ],
+        [
+          491.53,
+          1795379626.9391298
+        ],
+        [
+          492.39,
+          1795546078.5383697
+        ],
+        [
+          492.36,
+          1795801676.0537033
+        ]
+      ],
       "previous_quantities": [],
-      "first_date": 1787268378.4636588,
+      "first_date": 1793786406.6042867,
       "last_date": 0.0,
-      "price_is_new": false,
+      "price_is_new": true,
       "quantity_change": 0,
-      "first_ed": 0,
+      "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
-      "grade_company": "PSA",
-      "grade": 9.0,
+      "grade_company": "",
+      "grade": null,
       "grade_source": "auto"
     },
     {
@@ -691,6 +800,48 @@
       "grade_source": "auto"
     },
     {
+      "card": "Dragonite EX  (CP6 098)",
+      "canonical_name": "Pokemon_Products_Singles_Expansion-Pack-20th-Anniversary_Dragonite-EX-V2-CP6098",
+      "seller": {
+        "name": "Pokemondealseu",
+        "country": "Item location: Netherlands"
+      },
+      "language": "Japanese",
+      "price": 700.0,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "PSA 9 new cert",
+      "date": 1795916442.3606274,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          999.95,
+          1793285588.6743712
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1788768805.597999
+        ],
+        [
+          0,
+          1788768805.597999
+        ]
+      ],
+      "first_date": 1786195150.9060836,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 9.0,
+      "grade_source": "auto"
+    },
+    {
       "card": "Dragonite EX (CP6 098)",
       "canonical_name": "Pokemon_Products_Singles_Expansion-Pack-20th-Anniversary_Dragonite-EX-V2-CP6098",
       "seller": {
@@ -727,33 +878,37 @@
       "card": "Dragonite EX  (CP6 098)",
       "canonical_name": "Pokemon_Products_Singles_Expansion-Pack-20th-Anniversary_Dragonite-EX-V2-CP6098",
       "seller": {
-        "name": "Pokemondealseu",
-        "country": "Item location: Netherlands"
+        "name": "j0ly0nng",
+        "country": "Item location: United Kingdom"
       },
       "language": "Japanese",
-      "price": 999.95,
-      "quantity": 0,
+      "price": 1172.07,
+      "quantity": 1,
       "condition": "MT",
-      "comment": "PSA 9 new cert",
-      "date": 1788768805.597999,
-      "ended": true,
+      "comment": "PSA 10",
+      "date": 1795916442.3606274,
+      "ended": false,
       "new": false,
-      "previous_prices": [],
-      "previous_quantities": [
+      "previous_prices": [
         [
-          1,
-          1788768805.597999
+          1169.41,
+          1795546078.5383697
+        ],
+        [
+          1169.34,
+          1795801676.0537033
         ]
       ],
-      "first_date": 1786195150.9060836,
+      "previous_quantities": [],
+      "first_date": 1795546078.5383697,
       "last_date": 0.0,
-      "price_is_new": false,
+      "price_is_new": true,
       "quantity_change": 0,
-      "first_ed": 0,
+      "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
       "grade_company": "PSA",
-      "grade": 9.0,
+      "grade": 10.0,
       "grade_source": "auto"
     },
     {
@@ -801,7 +956,7 @@
       "quantity": 1,
       "condition": "MT",
       "comment": "PSA 10",
-      "date": 1791416854.92604,
+      "date": 1795916442.3606274,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -826,14 +981,19 @@
       },
       "language": "Japanese",
       "price": 2999.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "PSA 10",
-      "date": 1791416854.92604,
-      "ended": false,
+      "date": 1794284470.8317397,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1794284470.8317397
+        ]
+      ],
       "first_date": 1790985726.5710664,
       "last_date": 0.0,
       "price_is_new": false,
@@ -857,7 +1017,7 @@
       "quantity": 0,
       "condition": "MT",
       "comment": "DRAGONITE EX  GRADATA(PSA)10 POP 483",
-      "date": 1786195150.9060836,
+      "date": 1791965222.8422804,
       "ended": true,
       "new": false,
       "previous_prices": [],
@@ -865,6 +1025,14 @@
         [
           1,
           1786195150.9060836
+        ],
+        [
+          0,
+          1786195150.9060836
+        ],
+        [
+          1,
+          1791965222.8422804
         ]
       ],
       "first_date": 1786195150.9060836,

@@ -11,8 +11,8 @@
   ],
   "only_germany": false,
   "market_language": "",
-  "available": 16,
-  "available_graded": 3,
+  "available": 17,
+  "available_graded": 4,
   "sold": 0,
   "inserted": 0,
   "listings": [
@@ -156,14 +156,19 @@
         "country": "Item location: Cyprus"
       },
       "language": "Japanese",
-      "price": 180.0,
-      "quantity": 1,
+      "price": 170.0,
+      "quantity": 0,
       "condition": "LP",
-      "comment": "Takes 2 weeks to ship / Open to offers",
-      "date": 1791411334.3867896,
-      "ended": false,
+      "comment": "Takes 2 weeks to ship & free shipping",
+      "date": 1793262892.4981112,
+      "ended": true,
       "new": false,
-      "previous_prices": [],
+      "previous_prices": [
+        [
+          180.0,
+          1791588884.530405
+        ]
+      ],
       "previous_quantities": [
         [
           1,
@@ -188,6 +193,26 @@
         [
           0,
           1790698137.7813542
+        ],
+        [
+          1,
+          1791588884.530405
+        ],
+        [
+          0,
+          1791588884.530405
+        ],
+        [
+          1,
+          1792653264.57959
+        ],
+        [
+          0,
+          1792653264.57959
+        ],
+        [
+          1,
+          1793262892.4981112
         ]
       ],
       "first_date": 1786923580.1417773,
@@ -209,17 +234,21 @@
         "country": "Item location: Germany"
       },
       "language": "Japanese",
-      "price": 189.9,
+      "price": 199.9,
       "quantity": 1,
       "condition": "LP",
-      "comment": "ask for pics - fast & save shipping - check out my other cards",
-      "date": 1791411334.3867896,
+      "comment": "fast & save shipping - check out my other cards",
+      "date": 1796036768.5006561,
       "ended": false,
       "new": false,
       "previous_prices": [
         [
           199.9,
           1784689831.1498995
+        ],
+        [
+          189.9,
+          1793594352.1088445
         ]
       ],
       "previous_quantities": [
@@ -263,7 +292,7 @@
       "quantity": 1,
       "condition": "GD",
       "comment": "Groudon available",
-      "date": 1791411334.3867896,
+      "date": 1796036768.5006561,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -275,6 +304,14 @@
         [
           0,
           1785030941.2063677
+        ],
+        [
+          1,
+          1791763565.0618865
+        ],
+        [
+          0,
+          1791763565.0618865
         ]
       ],
       "first_date": 1779503742.4974313,
@@ -282,6 +319,67 @@
       "price_is_new": false,
       "quantity_change": 0,
       "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
+        "name": "Judanius",
+        "country": "Item location: Netherlands"
+      },
+      "language": "Japanese",
+      "price": 240.0,
+      "quantity": 1,
+      "condition": "GD",
+      "comment": "J12",
+      "date": 1796036768.5006561,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1794031553.6438973,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
+        "name": "wagnergeo",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 250.0,
+      "quantity": 0,
+      "condition": "GD",
+      "comment": "Ask for other Pictures",
+      "date": 1792917474.751171,
+      "ended": true,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [
+        [
+          1,
+          1792917474.751171
+        ]
+      ],
+      "first_date": 1792653264.57959,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
       "grade_company": "",
@@ -315,6 +413,157 @@
       "price_is_new": false,
       "quantity_change": 0,
       "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
+        "name": "Loronce82",
+        "country": "Item location: Switzerland"
+      },
+      "language": "Japanese",
+      "price": 274.99,
+      "quantity": 1,
+      "condition": "EX",
+      "comment": "Ask for pictures:)",
+      "date": 1796036768.5006561,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1795782972.9271295,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
+        "name": "JRM264",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 275.0,
+      "quantity": 1,
+      "condition": "EX",
+      "comment": "Ask for more pics(Groudon available)",
+      "date": 1796036768.5006561,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          298.0,
+          1795364171.6900427
+        ]
+      ],
+      "previous_quantities": [],
+      "first_date": 1795181237.3992207,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
+        "name": "TurboBallCards",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 279.99,
+      "quantity": 1,
+      "condition": "EX",
+      "comment": "sleeve>toploader",
+      "date": 1796036768.5006561,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          300.0,
+          1792075743.7138407
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1788297574.7306616
+        ],
+        [
+          0,
+          1788297574.7306616
+        ],
+        [
+          1,
+          1789729341.1678
+        ],
+        [
+          0,
+          1789729341.1678
+        ],
+        [
+          1,
+          1790867893.505608
+        ],
+        [
+          0,
+          1790867893.505608
+        ],
+        [
+          1,
+          1792075743.7138407
+        ],
+        [
+          0,
+          1792075743.7138407
+        ],
+        [
+          1,
+          1793262892.4981112
+        ],
+        [
+          0,
+          1793262892.4981112
+        ],
+        [
+          1,
+          1793901162.4675932
+        ],
+        [
+          0,
+          1793901162.4675932
+        ],
+        [
+          1,
+          1795181237.3992207
+        ],
+        [
+          0,
+          1795181237.3992207
+        ]
+      ],
+      "first_date": 1788297574.7306616,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
       "reverse_holo": 0,
       "archived": false,
       "grade_company": "",
@@ -456,20 +705,20 @@
       "card": "Primal Kyogre EX  (XY7 093)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
       "seller": {
-        "name": "PokeMano-Shop",
-        "country": "Item location: Netherlands"
+        "name": "GS-GameOn",
+        "country": "Item location: Italy"
       },
       "language": "Japanese",
-      "price": 299.99,
+      "price": 299.98,
       "quantity": 1,
       "condition": "EX",
-      "comment": "Many Japanese Vintage Singles&Graded cards available!",
-      "date": 1791411334.3867896,
+      "comment": "",
+      "date": 1796036768.5006561,
       "ended": false,
       "new": false,
       "previous_prices": [],
       "previous_quantities": [],
-      "first_date": 1783113472.82468,
+      "first_date": 1795782972.9271295,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
@@ -484,49 +733,24 @@
       "card": "Primal Kyogre EX  (XY7 093)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
       "seller": {
-        "name": "TurboBallCards",
-        "country": "Item location: Germany"
+        "name": "PokeMano-Shop",
+        "country": "Item location: Netherlands"
       },
       "language": "Japanese",
-      "price": 300.0,
+      "price": 299.99,
       "quantity": 1,
       "condition": "EX",
-      "comment": "sleeve>toploader. DIff nach § 25a UStG",
-      "date": 1791411334.3867896,
+      "comment": "Many Japanese Vintage Singles&Graded cards available!",
+      "date": 1796036768.5006561,
       "ended": false,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [
-        [
-          1,
-          1788297574.7306616
-        ],
-        [
-          0,
-          1788297574.7306616
-        ],
-        [
-          1,
-          1789729341.1678
-        ],
-        [
-          0,
-          1789729341.1678
-        ],
-        [
-          1,
-          1790867893.505608
-        ],
-        [
-          0,
-          1790867893.505608
-        ]
-      ],
-      "first_date": 1788297574.7306616,
+      "previous_quantities": [],
+      "first_date": 1783113472.82468,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
-      "first_ed": 0,
+      "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
       "grade_company": "",
@@ -648,51 +872,6 @@
       "card": "Primal Kyogre EX  (XY7 093)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
       "seller": {
-        "name": "antontonan",
-        "country": "Item location: Germany"
-      },
-      "language": "Japanese",
-      "price": 329.9,
-      "quantity": 1,
-      "condition": "EX",
-      "comment": "ex+. ask for pics - fast & save shipping - check out my other cards",
-      "date": 1791411334.3867896,
-      "ended": false,
-      "new": false,
-      "previous_prices": [],
-      "previous_quantities": [
-        [
-          1,
-          1787095612.7270539
-        ],
-        [
-          0,
-          1787095612.7270539
-        ],
-        [
-          1,
-          1789574901.1510086
-        ],
-        [
-          0,
-          1789574901.1510086
-        ]
-      ],
-      "first_date": 1785379576.2904127,
-      "last_date": 0.0,
-      "price_is_new": false,
-      "quantity_change": 0,
-      "first_ed": 1,
-      "reverse_holo": 0,
-      "archived": false,
-      "grade_company": "",
-      "grade": null,
-      "grade_source": "auto"
-    },
-    {
-      "card": "Primal Kyogre EX  (XY7 093)",
-      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
-      "seller": {
         "name": "Pokeversum",
         "country": "Item location: Germany"
       },
@@ -772,11 +951,11 @@
       },
       "language": "Japanese",
       "price": 360.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "",
       "date": 1791411334.3867896,
-      "ended": false,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -792,6 +971,10 @@
         [
           0,
           1789162625.5233512
+        ],
+        [
+          1,
+          1791411334.3867896
         ]
       ],
       "first_date": 1784689831.1498995,
@@ -863,7 +1046,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "A15",
-      "date": 1791411334.3867896,
+      "date": 1796036768.5006561,
       "ended": false,
       "new": false,
       "previous_prices": [
@@ -893,15 +1076,70 @@
       },
       "language": "Japanese",
       "price": 379.89,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "Ask for scans",
-      "date": 1791411334.3867896,
-      "ended": false,
+      "date": 1792241458.3846996,
+      "ended": true,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1792241458.3846996
+        ]
+      ],
       "first_date": 1787452401.4305077,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "",
+      "grade": null,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
+        "name": "antontonan",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 390.9,
+      "quantity": 1,
+      "condition": "EX",
+      "comment": "ex+. ask for pics - fast & save shipping - check out my other cards",
+      "date": 1796036768.5006561,
+      "ended": false,
+      "new": false,
+      "previous_prices": [
+        [
+          329.9,
+          1793594352.1088445
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1787095612.7270539
+        ],
+        [
+          0,
+          1787095612.7270539
+        ],
+        [
+          1,
+          1789574901.1510086
+        ],
+        [
+          0,
+          1789574901.1510086
+        ]
+      ],
+      "first_date": 1785379576.2904127,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
@@ -924,7 +1162,7 @@
       "quantity": 1,
       "condition": "NM",
       "comment": "C17",
-      "date": 1791411334.3867896,
+      "date": 1796036768.5006561,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -949,11 +1187,11 @@
       },
       "language": "Japanese",
       "price": 399.99,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "NM",
       "comment": "",
-      "date": 1791411334.3867896,
-      "ended": false,
+      "date": 1795528215.1067364,
+      "ended": true,
       "new": false,
       "previous_prices": [],
       "previous_quantities": [
@@ -964,6 +1202,10 @@
         [
           0,
           1787095612.7270539
+        ],
+        [
+          1,
+          1795528215.1067364
         ]
       ],
       "first_date": 1783640129.8497455,
@@ -1080,6 +1322,52 @@
       "card": "Primal Kyogre EX  (XY7 093)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
       "seller": {
+        "name": "Aquitaz",
+        "country": "Item location: Sweden"
+      },
+      "language": "Japanese",
+      "price": 469.99,
+      "quantity": 0,
+      "condition": "MT",
+      "comment": "Psa9 ask about cheaper shipping",
+      "date": 1795181237.3992207,
+      "ended": true,
+      "new": false,
+      "previous_prices": [
+        [
+          659.99,
+          1794263034.6826632
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1793764860.233251
+        ],
+        [
+          0,
+          1793764860.233251
+        ],
+        [
+          1,
+          1795181237.3992207
+        ]
+      ],
+      "first_date": 1793262892.4981112,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 9.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
         "name": "Pokeversum",
         "country": "Item location: Germany"
       },
@@ -1151,11 +1439,11 @@
       },
       "language": "Japanese",
       "price": 500.0,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "MT",
       "comment": "PSA 9 - UNLIMITED - 140311295",
-      "date": 1791411334.3867896,
-      "ended": false,
+      "date": 1791588884.530405,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -1175,6 +1463,10 @@
         [
           0,
           1785505143.1129918
+        ],
+        [
+          1,
+          1791588884.530405
         ]
       ],
       "first_date": 1780332965.6028838,
@@ -1245,8 +1537,8 @@
       "price": 525.0,
       "quantity": 0,
       "condition": "NM",
-      "comment": "RELISTED! ",
-      "date": 1790543772.459839,
+      "comment": "",
+      "date": 1795364171.6900427,
       "ended": true,
       "new": false,
       "previous_prices": [],
@@ -1278,6 +1570,22 @@
         [
           1,
           1790543772.459839
+        ],
+        [
+          0,
+          1790543772.459839
+        ],
+        [
+          1,
+          1793764860.233251
+        ],
+        [
+          0,
+          1793764860.233251
+        ],
+        [
+          1,
+          1795364171.6900427
         ]
       ],
       "first_date": 1783113472.82468,
@@ -1407,11 +1715,20 @@
       "quantity": 1,
       "condition": "MT",
       "comment": "PCA 9.5",
-      "date": 1791411334.3867896,
+      "date": 1796036768.5006561,
       "ended": false,
       "new": false,
       "previous_prices": [],
-      "previous_quantities": [],
+      "previous_quantities": [
+        [
+          1,
+          1795364171.6900427
+        ],
+        [
+          0,
+          1795364171.6900427
+        ]
+      ],
       "first_date": 1791153295.4480422,
       "last_date": 0.0,
       "price_is_new": false,
@@ -1435,7 +1752,7 @@
       "quantity": 1,
       "condition": "MT",
       "comment": "collect aura 10 first edition",
-      "date": 1791411334.3867896,
+      "date": 1796036768.5006561,
       "ended": false,
       "new": false,
       "previous_prices": [],
@@ -1488,6 +1805,96 @@
       "card": "Primal Kyogre EX  (XY7 093)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
       "seller": {
+        "name": "finntasy",
+        "country": "Item location: Netherlands"
+      },
+      "language": "Japanese",
+      "price": 1050.0,
+      "quantity": 0,
+      "condition": "MT",
+      "comment": "CGC Gem MT 10",
+      "date": 1795528215.1067364,
+      "ended": true,
+      "new": false,
+      "previous_prices": [
+        [
+          650.0,
+          1779672933.1823928
+        ],
+        [
+          750.0,
+          1782588246.6064913
+        ],
+        [
+          1200.0,
+          1794522661.2983708
+        ]
+      ],
+      "previous_quantities": [
+        [
+          1,
+          1786747834.3883379
+        ],
+        [
+          0,
+          1786747834.3883379
+        ],
+        [
+          1,
+          1793594352.1088445
+        ],
+        [
+          0,
+          1793594352.1088445
+        ],
+        [
+          1,
+          1795528215.1067364
+        ]
+      ],
+      "first_date": 1779439430.3236148,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "CGC",
+      "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
+        "name": "Teoogg",
+        "country": "Item location: Italy"
+      },
+      "language": "Japanese",
+      "price": 1099.0,
+      "quantity": 1,
+      "condition": "NM",
+      "comment": "PSA 9",
+      "date": 1796036768.5006561,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1792075743.7138407,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 0,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 9.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
         "name": "Konti07",
         "country": "Item location: Germany"
       },
@@ -1534,45 +1941,60 @@
       "card": "Primal Kyogre EX  (XY7 093)",
       "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
       "seller": {
-        "name": "finntasy",
-        "country": "Item location: Netherlands"
+        "name": "Poke-Gallery",
+        "country": "Item location: Germany"
       },
       "language": "Japanese",
-      "price": 1200.0,
+      "price": 1250.0,
       "quantity": 1,
       "condition": "MT",
-      "comment": "CGC Gem MT 10",
-      "date": 1791411334.3867896,
+      "comment": "PSA 10",
+      "date": 1796036768.5006561,
       "ended": false,
       "new": false,
       "previous_prices": [
         [
-          650.0,
-          1779672933.1823928
-        ],
-        [
-          750.0,
-          1782588246.6064913
+          1495.0,
+          1794522661.2983708
         ]
       ],
-      "previous_quantities": [
-        [
-          1,
-          1786747834.3883379
-        ],
-        [
-          0,
-          1786747834.3883379
-        ]
-      ],
-      "first_date": 1779439430.3236148,
+      "previous_quantities": [],
+      "first_date": 1793764860.233251,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
       "first_ed": 1,
       "reverse_holo": 0,
       "archived": false,
-      "grade_company": "CGC",
+      "grade_company": "PSA",
+      "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
+        "name": "CardArmor",
+        "country": "Item location: Germany"
+      },
+      "language": "Japanese",
+      "price": 1399.99,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "PSA10 1st ed - Groudon availble aswell",
+      "date": 1796036768.5006561,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1794522661.2983708,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
       "grade": 10.0,
       "grade_source": "auto"
     },
@@ -1585,11 +2007,11 @@
       },
       "language": "Japanese",
       "price": 1449.99,
-      "quantity": 1,
+      "quantity": 0,
       "condition": "MT",
       "comment": "PSA10 - Groudon availble aswell (§19 Ustg)",
-      "date": 1791411334.3867896,
-      "ended": false,
+      "date": 1792241458.3846996,
+      "ended": true,
       "new": false,
       "previous_prices": [
         [
@@ -1609,6 +2031,10 @@
         [
           0,
           1787095612.7270539
+        ],
+        [
+          1,
+          1792241458.3846996
         ]
       ],
       "first_date": 1784489284.3111663,
@@ -1686,6 +2112,34 @@
         ]
       ],
       "first_date": 1782772667.9879951,
+      "last_date": 0.0,
+      "price_is_new": false,
+      "quantity_change": 0,
+      "first_ed": 1,
+      "reverse_holo": 0,
+      "archived": false,
+      "grade_company": "PSA",
+      "grade": 10.0,
+      "grade_source": "auto"
+    },
+    {
+      "card": "Primal Kyogre EX  (XY7 093)",
+      "canonical_name": "Pokemon_Products_Singles_Bandit-Ring_Primal-Kyogre-EX",
+      "seller": {
+        "name": "Giooo",
+        "country": "Item location: Switzerland"
+      },
+      "language": "Japanese",
+      "price": 2000.0,
+      "quantity": 1,
+      "condition": "MT",
+      "comment": "PSA 10",
+      "date": 1796036768.5006561,
+      "ended": false,
+      "new": false,
+      "previous_prices": [],
+      "previous_quantities": [],
+      "first_date": 1791588884.530405,
       "last_date": 0.0,
       "price_is_new": false,
       "quantity_change": 0,
